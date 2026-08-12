@@ -49,6 +49,8 @@ function loadFunctions(){
       visibilityState:'visible'
     },
     navigator:{},
+    location:{assigned:'',assign(path){this.assigned=path}},
+    confirm:()=>true,
     fetch:async(url)=>String(url).includes('beederboard-data.json')
       ? {ok:true,status:200,json:async()=>beederboardSnapshot}
       : {ok:true,status:200,json:async()=>({result:[]})},
@@ -244,6 +246,26 @@ test('HoneyBound is click-loaded same-origin with blank-stage restoration and a 
   assert.doesNotMatch(css,/body\.honeybound-active \.hero-media video \{ visibility: hidden; \}/);
   assert.match(js,/isPositivePhone/);
   assert.match(js,/location\.assign\(HONEYBOUND_PATH\)/);
+});
+
+test('active embedded HoneyBound asks before full-screen navigation and cancel preserves the run',()=>{
+  assert.match(html,/id="openHoneyboundFullscreen"[^>]+href="\/honeybound\/"/);
+  const app=loadFunctions();
+  const frame=app.document.querySelector('#honeyboundFrame');
+  const link=app.document.querySelector('#openHoneyboundFullscreen');
+  frame.src='/honeybound/';
+  frame.classList.contains=token=>token==='active';
+  let prevented=false;
+  let prompt='';
+  app.confirm=message=>{prompt=message;return false};
+  link.listeners.get('click')({preventDefault(){prevented=true;}});
+  assert.equal(prevented,true);
+  assert.match(prompt,/sure you want to exit/i);
+  assert.equal(app.location.assigned,'');
+
+  app.confirm=()=>true;
+  link.listeners.get('click')({preventDefault(){}});
+  assert.equal(app.location.assigned,'/honeybound/');
 });
 
 test('HoneyBound embed has no redundant fullscreen attribute or unresolved Tailwind import',()=>{

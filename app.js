@@ -28,6 +28,7 @@ const toast = document.querySelector('#toast');
 const honeyboundFrame = document.querySelector('#honeyboundFrame');
 const honeyboundLaunch = document.querySelector('#honeyboundLaunch');
 const playHoneybound = document.querySelector('#playHoneybound');
+const openHoneyboundFullscreen = document.querySelector('#openHoneyboundFullscreen');
 const burnTotalValue = document.querySelector('#burnTotalValue');
 const burnTotalFreshness = document.querySelector('#burnTotalFreshness');
 const beederboardPanel = document.querySelector('.beederboard-panel');
@@ -717,6 +718,16 @@ function openHoneybound() {
 }
 
 playHoneybound.addEventListener('click', openHoneybound);
+openHoneyboundFullscreen.addEventListener('click', event => {
+  const embeddedGameIsOpen = honeyboundFrame.src !== 'about:blank'
+    && honeyboundFrame.classList.contains('active');
+  if (!embeddedGameIsOpen) return;
+  event.preventDefault();
+  const confirmed = window.confirm(
+    'Are you sure you want to exit your current HoneyBound game and open full screen? Your current run will disconnect.'
+  );
+  if (confirmed) location.assign(HONEYBOUND_PATH);
+});
 honeyboundFrame.addEventListener('load', syncHoneyboundWalletBridge);
 honeyboundFrame.addEventListener('pointerdown', () => {
   syncHoneyboundWalletBridge();
