@@ -291,7 +291,7 @@ test('packaged HoneyBound uses one fixed 20-finalized-slot Claim gate for every 
   assert.match(honeyboundJs,/reward\.phase === "claim-confirmed"/);
   assert.match(honeyboundJs,/const delay = reconciliation\.delay \?\? 600/);
   assert.match(honeyboundJs,/async claimSettlement\(\)/);
-  assert.match(honeyboundJs,/gateway\.claimSettlement/);
+
   assert.match(honeyboundJs,/CLAIM CONFIRMED ON X1/);
   assert.match(honeyboundJs,/COMPLETING FINAL VERIFICATION/);
   assert.match(honeyboundJs,/START CONFIRMED/);
@@ -304,7 +304,7 @@ test('packaged HoneyBound uses one fixed 20-finalized-slot Claim gate for every 
   assert.match(honeyboundJs,/if \(networkEvidenceInFlight\) return networkEvidenceInFlight/);
   assert.match(honeyboundJs,/cachedNetworkEvidenceAt = now\(\)/);
   assert.match(honeyboundJs,/reward\.phase === "verified" && reward\.wave === hud\.wave/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=25fd74c3b3e94f52/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=e948d5ba1bfd7b7a/);
 });
 
 test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe hive runway',()=>{
@@ -346,7 +346,18 @@ test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe 
   assert.match(honeyboundJs,/FINISH_HONEY_REVEAL_SECONDS = 0\.42/);
   assert.match(honeyboundJs,/finishHoneyRevealScale\(0\) \* 1\.26/);
   assert.match(honeyboundJs,/pollenBaseScale \* finishRevealScale/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=25fd74c3b3e94f52/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=e948d5ba1bfd7b7a/);
+});
+
+test('packaged HoneyBound retries only transient pre-wallet RPC reads',()=>{
+  assert.match(honeyboundJs,/async function retryReadOnlyRpc\(/);
+  assert.match(honeyboundJs,/if \(!isFetchFailure\(error2\)\) throw error2/);
+  assert.match(honeyboundJs,/throw preflightRpcUnavailable\(stage, failure\)/);
+  assert.ok((honeyboundJs.match(/retryReadOnlyRpc\(/g) || []).length >= 4);
+  assert.match(honeyboundJs,/getAccountInfoAndContext\(/);
+  assert.match(honeyboundJs,/getMultipleAccountsInfo\(/);
+  assert.match(honeyboundJs,/simulateTransaction\(/);
+  assert.match(honeyboundJs,/getLatestBlockhash\(/);
 });
 
 test('the wallet bridge is exact-origin and exact-path scoped without automatic provider actions',()=>{

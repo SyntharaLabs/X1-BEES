@@ -43416,9 +43416,28 @@ X1 Blockchain`)
     claimReadinessFromSession: () => claimReadinessFromSession,
     createBrowserGateway: () => createBrowserGateway,
     prepareSimulatedLegacyTransaction: () => prepareSimulatedLegacyTransaction,
+    retryReadOnlyRpc: () => retryReadOnlyRpc,
     simulateLegacyTransaction: () => simulateLegacyTransaction,
     verifyFinalizedClaimRecord: () => verifyFinalizedClaimRecord
   });
+  async function retryReadOnlyRpc(operation, {
+    stage = "Claim preflight",
+    attempts = 3,
+    delay = 400,
+    sleep: sleep2 = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds))
+  } = {}) {
+    let failure = null;
+    for (let attempt = 0; attempt < attempts; attempt++) {
+      try {
+        return await operation();
+      } catch (error2) {
+        failure = error2;
+        if (!isFetchFailure(error2)) throw error2;
+        if (attempt + 1 < attempts) await sleep2(delay * (attempt + 1));
+      }
+    }
+    throw preflightRpcUnavailable(stage, failure);
+  }
   async function prepareSimulatedLegacyTransaction(connection, prepare, {
     attempts = 5,
     delay = 1200,
@@ -43438,6 +43457,7 @@ X1 Blockchain`)
       if (lastFailure?.nonRetryable) throw lastFailure;
       if (attempt + 1 < attempts) await sleep2(delay * (attempt + 1));
     }
+    if (isFetchFailure(lastFailure)) throw preflightRpcUnavailable("Claim simulation", lastFailure);
     throw lastFailure || new Error("Unsigned transaction simulation retry exhausted");
   }
   function createBrowserGateway(rawProvider, endpoint = X1_MAINNET_RPC, injectedConnection = null) {
@@ -43454,7 +43474,10 @@ X1 Blockchain`)
     const snapshot = async (action) => {
       const playerKey = key2(), configKey = beeConfigPda()[0], sessionKey = beeSessionPda(playerKey)[0];
       const keys = [PROGRAM_ID, STATE, configKey, sessionKey, BEE_MINT, beeAccount(), X1X_MINT, x1xAccount(), BEE_TOKEN_PROGRAM, TOKEN_PROGRAM, ASSOCIATED_TOKEN_PROGRAM];
-      const [program, stateInfo, configInfo, sessionInfo, beeMintInfo, beeInfo, x1xMintInfo, x1xInfo, beeProgram, tokenProgram, ataProgram] = await connection.getMultipleAccountsInfo(keys, "finalized");
+      const [program, stateInfo, configInfo, sessionInfo, beeMintInfo, beeInfo, x1xMintInfo, x1xInfo, beeProgram, tokenProgram, ataProgram] = await retryReadOnlyRpc(
+        () => connection.getMultipleAccountsInfo(keys, "finalized"),
+        { stage: `${action} account snapshot` }
+      );
       requireExecutable(program, "Shared program");
       requireExecutable(beeProgram, "Token-2022 program");
       requireExecutable(tokenProgram, "SPL Token program");
@@ -43505,7 +43528,10 @@ X1 Blockchain`)
       else if (action === "restart") instructions.push(restartInstruction(current.playerKey));
       else instructions.push(...buildClaimLaneInstructions({ player: current.playerKey, beeAccount: beeAccount(), x1xAccount: x1xAccount(), wave, x1xExists: current.x1xExists, startFirst: startBeforeClaim, restartFirst: restartBeforeClaim }));
       const prepared = await prepareSimulatedLegacyTransaction(connection, async () => {
-        const { blockhash, lastValidBlockHeight } = await connection.getLatestBlockhash("finalized");
+        const { blockhash, lastValidBlockHeight } = await retryReadOnlyRpc(
+          () => connection.getLatestBlockhash("finalized"),
+          { stage: `${submittedAction} blockhash` }
+        );
         const transaction = new Transaction({ feePayer: current.playerKey, blockhash, lastValidBlockHeight }).add(...instructions);
         return { transaction, blockhash, lastValidBlockHeight };
       });
@@ -43621,7 +43647,10 @@ X1 Blockchain`)
       },
       async claimReadiness(wave) {
         const playerKey = key2();
-        const result = await connection.getAccountInfoAndContext(beeSessionPda(playerKey)[0], "finalized");
+        const result = await retryReadOnlyRpc(
+          () => connection.getAccountInfoAndContext(beeSessionPda(playerKey)[0], "finalized"),
+          { stage: "Claim readiness" }
+        );
         const session = decodeBeeSession(result.value, playerKey, { required: true });
         return claimReadinessFromSession({ session, player: playerKey, wave, contextSlot: result.context.slot });
       },
@@ -43647,7 +43676,7 @@ X1 Blockchain`)
       }
     };
   }
-  var import_buffer7, ASSOCIATED_TOKEN_PROGRAM, BEE_MIN_SLOTS_PER_WAVE, associatedTokenAddress, claimReadinessFromSession, verifyFinalizedClaimRecord, createAtaInstruction2, buildClaimLaneInstructions, simulateLegacyTransaction, simulationFailure, withRpcTimeout, broadcastSignedTransaction;
+  var import_buffer7, ASSOCIATED_TOKEN_PROGRAM, BEE_MIN_SLOTS_PER_WAVE, associatedTokenAddress, claimReadinessFromSession, verifyFinalizedClaimRecord, createAtaInstruction2, buildClaimLaneInstructions, simulateLegacyTransaction, simulationFailure, withRpcTimeout, isFetchFailure, preflightRpcUnavailable, broadcastSignedTransaction;
   var init_browser_gateway = __esm({
     "app/bee-x1x/browser-gateway.mjs"() {
       "use strict";
@@ -43774,6 +43803,13 @@ X1 Blockchain`)
           }
         );
       });
+      isFetchFailure = (error2) => error2 instanceof TypeError && /failed to fetch/i.test(error2.message);
+      preflightRpcUnavailable = (stage, cause) => {
+        const error2 = new Error(`X1 RPC UNAVAILABLE WHILE CHECKING ${stage.toUpperCase()}. NO TRANSACTION WAS SENT; TRY CLAIM AGAIN.`);
+        error2.code = "HONEYBOUND_PREFLIGHT_RPC_UNAVAILABLE";
+        error2.cause = cause;
+        return error2;
+      };
       broadcastSignedTransaction = (connection, signedBytes) => connection.sendRawTransaction(signedBytes, { skipPreflight: true });
     }
   });
