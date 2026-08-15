@@ -34,9 +34,9 @@
   ));
   var __toCommonJS = (mod2) => __copyProps(__defProp({}, "__esModule", { value: true }), mod2);
 
-  // node_modules/buffer/node_modules/base64-js/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/node_modules/base64-js/index.js
   var require_base64_js = __commonJS({
-    "node_modules/buffer/node_modules/base64-js/index.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/node_modules/base64-js/index.js"(exports) {
       "use strict";
       exports.byteLength = byteLength;
       exports.toByteArray = toByteArray;
@@ -135,9 +135,9 @@
     }
   });
 
-  // node_modules/ieee754/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/ieee754/index.js
   var require_ieee754 = __commonJS({
-    "node_modules/ieee754/index.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/ieee754/index.js"(exports) {
       exports.read = function(buffer, offset2, isLE2, mLen, nBytes) {
         var e, m;
         var eLen = nBytes * 8 - mLen - 1;
@@ -218,9 +218,9 @@
     }
   });
 
-  // node_modules/buffer/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/index.js
   var require_buffer = __commonJS({
-    "node_modules/buffer/index.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/index.js"(exports) {
       "use strict";
       var base64 = require_base64_js();
       var ieee754 = require_ieee754();
@@ -1810,9 +1810,9 @@
     }
   });
 
-  // node_modules/scheduler/cjs/scheduler.development.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/scheduler/cjs/scheduler.development.js
   var require_scheduler_development = __commonJS({
-    "node_modules/scheduler/cjs/scheduler.development.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/scheduler/cjs/scheduler.development.js"(exports) {
       "use strict";
       (function() {
         function performWorkUntilDeadline() {
@@ -2069,9 +2069,9 @@
     }
   });
 
-  // node_modules/scheduler/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/scheduler/index.js
   var require_scheduler = __commonJS({
-    "node_modules/scheduler/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/scheduler/index.js"(exports, module) {
       "use strict";
       if (false) {
         module.exports = null;
@@ -2081,9 +2081,9 @@
     }
   });
 
-  // node_modules/react/cjs/react.development.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/cjs/react.development.js
   var require_react_development = __commonJS({
-    "node_modules/react/cjs/react.development.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/cjs/react.development.js"(exports, module) {
       "use strict";
       (function() {
         function defineDeprecationWarning(methodName, info) {
@@ -3053,9 +3053,9 @@
     }
   });
 
-  // node_modules/react/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/index.js
   var require_react = __commonJS({
-    "node_modules/react/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/index.js"(exports, module) {
       "use strict";
       if (false) {
         module.exports = null;
@@ -3065,9 +3065,9 @@
     }
   });
 
-  // node_modules/react-dom/cjs/react-dom.development.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/cjs/react-dom.development.js
   var require_react_dom_development = __commonJS({
-    "node_modules/react-dom/cjs/react-dom.development.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/cjs/react-dom.development.js"(exports) {
       "use strict";
       (function() {
         function noop() {
@@ -3309,9 +3309,9 @@
     }
   });
 
-  // node_modules/react-dom/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/index.js
   var require_react_dom = __commonJS({
-    "node_modules/react-dom/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/index.js"(exports, module) {
       "use strict";
       if (false) {
         checkDCE();
@@ -3322,9 +3322,9 @@
     }
   });
 
-  // node_modules/react-dom/cjs/react-dom-client.development.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/cjs/react-dom-client.development.js
   var require_react_dom_client_development = __commonJS({
-    "node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
       "use strict";
       (function() {
         function findHook(fiber, id) {
@@ -23221,9 +23221,9 @@
     }
   });
 
-  // node_modules/react-dom/client.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/client.js
   var require_client = __commonJS({
-    "node_modules/react-dom/client.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react-dom/client.js"(exports, module) {
       "use strict";
       if (false) {
         checkDCE();
@@ -23234,9 +23234,9 @@
     }
   });
 
-  // node_modules/react/cjs/react-jsx-runtime.development.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/cjs/react-jsx-runtime.development.js
   var require_react_jsx_runtime_development = __commonJS({
-    "node_modules/react/cjs/react-jsx-runtime.development.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/cjs/react-jsx-runtime.development.js"(exports) {
       "use strict";
       (function() {
         function getComponentNameFromType(type2) {
@@ -23491,9 +23491,9 @@
     }
   });
 
-  // node_modules/react/jsx-runtime.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/jsx-runtime.js
   var require_jsx_runtime = __commonJS({
-    "node_modules/react/jsx-runtime.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/react/jsx-runtime.js"(exports, module) {
       "use strict";
       if (false) {
         module.exports = null;
@@ -23503,15 +23503,15 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/crypto.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/crypto.js
   var crypto2;
   var init_crypto = __esm({
-    "node_modules/@noble/hashes/esm/crypto.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/crypto.js"() {
       crypto2 = typeof globalThis === "object" && "crypto" in globalThis ? globalThis.crypto : void 0;
     }
   });
 
-  // node_modules/@noble/hashes/esm/utils.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/utils.js
   function isBytes(a) {
     return a instanceof Uint8Array || ArrayBuffer.isView(a) && a.constructor.name === "Uint8Array";
   }
@@ -23652,7 +23652,7 @@
   }
   var isLE, swap32IfBE, hasHexBuiltin, hexes, asciis, Hash;
   var init_utils = __esm({
-    "node_modules/@noble/hashes/esm/utils.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/utils.js"() {
       init_crypto();
       isLE = /* @__PURE__ */ (() => new Uint8Array(new Uint32Array([287454020]).buffer)[0] === 68)();
       swap32IfBE = isLE ? (u) => u : byteSwap32;
@@ -23667,7 +23667,7 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/_md.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/_md.js
   function setBigUint64(view, byteOffset, value, isLE2) {
     if (typeof view.setBigUint64 === "function")
       return view.setBigUint64(byteOffset, value, isLE2);
@@ -23688,7 +23688,7 @@
   }
   var HashMD, SHA256_IV, SHA512_IV;
   var init_md = __esm({
-    "node_modules/@noble/hashes/esm/_md.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/_md.js"() {
       init_utils();
       HashMD = class extends Hash {
         constructor(blockLen, outputLen, padOffset, isLE2) {
@@ -23811,7 +23811,7 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/_u64.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/_u64.js
   function fromBig(n, le = false) {
     if (le)
       return { h: Number(n & U32_MASK64), l: Number(n >> _32n & U32_MASK64) };
@@ -23833,7 +23833,7 @@
   }
   var U32_MASK64, _32n, shrSH, shrSL, rotrSH, rotrSL, rotrBH, rotrBL, rotlSH, rotlSL, rotlBH, rotlBL, add3L, add3H, add4L, add4H, add5L, add5H;
   var init_u64 = __esm({
-    "node_modules/@noble/hashes/esm/_u64.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/_u64.js"() {
       U32_MASK64 = /* @__PURE__ */ BigInt(2 ** 32 - 1);
       _32n = /* @__PURE__ */ BigInt(32);
       shrSH = (h, _l, s) => h >>> s;
@@ -23855,10 +23855,10 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/sha2.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha2.js
   var SHA256_K, SHA256_W, SHA256, K512, SHA512_Kh, SHA512_Kl, SHA512_W_H, SHA512_W_L, SHA512, sha256, sha512;
   var init_sha2 = __esm({
-    "node_modules/@noble/hashes/esm/sha2.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha2.js"() {
       init_md();
       init_u64();
       init_utils();
@@ -24201,7 +24201,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/utils.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/utils.js
   function _abool2(value, title = "") {
     if (typeof value !== "boolean") {
       const prefix = title && `"${title}"`;
@@ -24362,7 +24362,7 @@
   }
   var _0n, _1n, isPosBig, bitMask, notImplemented;
   var init_utils2 = __esm({
-    "node_modules/@noble/curves/esm/utils.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/utils.js"() {
       init_utils();
       init_utils();
       _0n = /* @__PURE__ */ BigInt(0);
@@ -24375,7 +24375,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/abstract/modular.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/modular.js
   function mod(a, b) {
     const result = a % b;
     return result >= _0n2 ? result : b + result;
@@ -24692,7 +24692,7 @@
   }
   var _0n2, _1n2, _2n, _3n, _4n, _5n, _7n, _8n, _9n, _16n, isNegativeLE, FIELD_FIELDS;
   var init_modular = __esm({
-    "node_modules/@noble/curves/esm/abstract/modular.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/modular.js"() {
       init_utils2();
       _0n2 = BigInt(0);
       _1n2 = BigInt(1);
@@ -24727,7 +24727,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/abstract/curve.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/curve.js
   function negateCt(condition, item) {
     const neg = item.negate();
     return condition ? neg : item;
@@ -24875,7 +24875,7 @@
   }
   var _0n3, _1n3, pointPrecomputes, pointWindowSizes, wNAF;
   var init_curve = __esm({
-    "node_modules/@noble/curves/esm/abstract/curve.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/curve.js"() {
       init_utils2();
       init_modular();
       _0n3 = BigInt(0);
@@ -25012,7 +25012,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/abstract/edwards.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/edwards.js
   function isEdValidXY(Fp2, CURVE, x, y) {
     const x2 = Fp2.sqr(x);
     const y2 = Fp2.sqr(y);
@@ -25493,7 +25493,7 @@
   }
   var _0n4, _1n4, _2n2, _8n2, PrimeEdwardsPoint;
   var init_edwards = __esm({
-    "node_modules/@noble/curves/esm/abstract/edwards.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/edwards.js"() {
       init_utils2();
       init_curve();
       init_modular();
@@ -25571,7 +25571,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/ed25519.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/ed25519.js
   function ed25519_pow_2_252_3(x) {
     const _10n = BigInt(10), _20n = BigInt(20), _40n = BigInt(40), _80n = BigInt(80);
     const P = ed25519_CURVE_p;
@@ -25649,7 +25649,7 @@
   }
   var _0n5, _1n5, _2n3, _3n2, _5n2, _8n3, ed25519_CURVE_p, ed25519_CURVE, ED25519_SQRT_M1, Fp, Fn, ed25519Defaults, ed25519, SQRT_M1, SQRT_AD_MINUS_ONE, INVSQRT_A_MINUS_D, ONE_MINUS_D_SQ, D_MINUS_ONE_SQ, invertSqrt, MAX_255B, bytes255ToNumberLE, _RistrettoPoint;
   var init_ed25519 = __esm({
-    "node_modules/@noble/curves/esm/ed25519.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/ed25519.js"() {
       init_sha2();
       init_utils();
       init_curve();
@@ -25805,15 +25805,15 @@
     }
   });
 
-  // (disabled):node_modules/buffer/index.js
+  // (disabled):../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/index.js
   var require_buffer2 = __commonJS({
-    "(disabled):node_modules/buffer/index.js"() {
+    "(disabled):../HoneyBound-BEE-X1X-Integration-v1/node_modules/buffer/index.js"() {
     }
   });
 
-  // node_modules/bn.js/lib/bn.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/bn.js/lib/bn.js
   var require_bn = __commonJS({
-    "node_modules/bn.js/lib/bn.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/bn.js/lib/bn.js"(exports, module) {
       (function(module2, exports2) {
         "use strict";
         function assert3(val, msg) {
@@ -28711,9 +28711,9 @@
     }
   });
 
-  // node_modules/safe-buffer/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/safe-buffer/index.js
   var require_safe_buffer = __commonJS({
-    "node_modules/safe-buffer/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/safe-buffer/index.js"(exports, module) {
       var buffer = require_buffer();
       var Buffer10 = buffer.Buffer;
       function copyProps(src, dst) {
@@ -28769,9 +28769,9 @@
     }
   });
 
-  // node_modules/@solana/web3.js/node_modules/base-x/src/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/base-x/src/index.js
   var require_src = __commonJS({
-    "node_modules/@solana/web3.js/node_modules/base-x/src/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/base-x/src/index.js"(exports, module) {
       "use strict";
       var _Buffer = require_safe_buffer().Buffer;
       function base2(ALPHABET2) {
@@ -28904,27 +28904,27 @@
     }
   });
 
-  // node_modules/@solana/web3.js/node_modules/bs58/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/bs58/index.js
   var require_bs58 = __commonJS({
-    "node_modules/@solana/web3.js/node_modules/bs58/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/bs58/index.js"(exports, module) {
       var basex = require_src();
       var ALPHABET2 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
       module.exports = basex(ALPHABET2);
     }
   });
 
-  // node_modules/@noble/hashes/esm/sha256.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha256.js
   var sha2562;
   var init_sha256 = __esm({
-    "node_modules/@noble/hashes/esm/sha256.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha256.js"() {
       init_sha2();
       sha2562 = sha256;
     }
   });
 
-  // node_modules/borsh/node_modules/base-x/src/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/node_modules/base-x/src/index.js
   var require_src2 = __commonJS({
-    "node_modules/borsh/node_modules/base-x/src/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/node_modules/base-x/src/index.js"(exports, module) {
       "use strict";
       var _Buffer = require_safe_buffer().Buffer;
       function base2(ALPHABET2) {
@@ -29057,18 +29057,18 @@
     }
   });
 
-  // node_modules/borsh/node_modules/bs58/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/node_modules/bs58/index.js
   var require_bs582 = __commonJS({
-    "node_modules/borsh/node_modules/bs58/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/node_modules/bs58/index.js"(exports, module) {
       var basex = require_src2();
       var ALPHABET2 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
       module.exports = basex(ALPHABET2);
     }
   });
 
-  // node_modules/text-encoding-utf-8/lib/encoding.lib.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/text-encoding-utf-8/lib/encoding.lib.js
   var require_encoding_lib = __commonJS({
-    "node_modules/text-encoding-utf-8/lib/encoding.lib.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/text-encoding-utf-8/lib/encoding.lib.js"(exports) {
       "use strict";
       function inRange2(a, min, max) {
         return min <= a && a <= max;
@@ -29433,9 +29433,9 @@
     }
   });
 
-  // node_modules/borsh/lib/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/lib/index.js
   var require_lib = __commonJS({
-    "node_modules/borsh/lib/index.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/borsh/lib/index.js"(exports) {
       "use strict";
       var __createBinding = exports && exports.__createBinding || (Object.create ? (function(o, m, k, k2) {
         if (k2 === void 0) k2 = k;
@@ -29859,9 +29859,9 @@
     }
   });
 
-  // node_modules/@solana/buffer-layout/lib/Layout.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/buffer-layout/lib/Layout.js
   var require_Layout = __commonJS({
-    "node_modules/@solana/buffer-layout/lib/Layout.js"(exports) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/buffer-layout/lib/Layout.js"(exports) {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
       exports.s16 = exports.s8 = exports.nu64be = exports.u48be = exports.u40be = exports.u32be = exports.u24be = exports.u16be = exports.nu64 = exports.u48 = exports.u40 = exports.u32 = exports.u24 = exports.u16 = exports.u8 = exports.offset = exports.greedy = exports.Constant = exports.UTF8 = exports.CString = exports.Blob = exports.Boolean = exports.BitField = exports.BitStructure = exports.VariantLayout = exports.Union = exports.UnionLayoutDiscriminator = exports.UnionDiscriminator = exports.Structure = exports.Sequence = exports.DoubleBE = exports.Double = exports.FloatBE = exports.Float = exports.NearInt64BE = exports.NearInt64 = exports.NearUInt64BE = exports.NearUInt64 = exports.IntBE = exports.Int = exports.UIntBE = exports.UInt = exports.OffsetLayout = exports.GreedyCount = exports.ExternalLayout = exports.bindConstructorLayout = exports.nameWithProperty = exports.Layout = exports.uint8ArrayToBuffer = exports.checkUint8Array = void 0;
@@ -31216,7 +31216,7 @@
     }
   });
 
-  // node_modules/@solana/web3.js/node_modules/@solana/errors/dist/index.browser.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/errors/dist/index.browser.mjs
   function getHumanReadableErrorMessage(code, context = {}) {
     const messageFormatString = SolanaErrorMessages[code];
     if (messageFormatString.length === 0) {
@@ -31315,7 +31315,7 @@
   }
   var SOLANA_ERROR__BLOCK_HEIGHT_EXCEEDED, SOLANA_ERROR__INVALID_NONCE, SOLANA_ERROR__NONCE_ACCOUNT_NOT_FOUND, SOLANA_ERROR__BLOCKHASH_STRING_LENGTH_OUT_OF_RANGE, SOLANA_ERROR__INVALID_BLOCKHASH_BYTE_LENGTH, SOLANA_ERROR__LAMPORTS_OUT_OF_RANGE, SOLANA_ERROR__MALFORMED_BIGINT_STRING, SOLANA_ERROR__MALFORMED_NUMBER_STRING, SOLANA_ERROR__TIMESTAMP_OUT_OF_RANGE, SOLANA_ERROR__MALFORMED_JSON_RPC_ERROR, SOLANA_ERROR__JSON_RPC__PARSE_ERROR, SOLANA_ERROR__JSON_RPC__INTERNAL_ERROR, SOLANA_ERROR__JSON_RPC__INVALID_PARAMS, SOLANA_ERROR__JSON_RPC__METHOD_NOT_FOUND, SOLANA_ERROR__JSON_RPC__INVALID_REQUEST, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_MIN_CONTEXT_SLOT_NOT_REACHED, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_UNSUPPORTED_TRANSACTION_VERSION, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_BLOCK_STATUS_NOT_AVAILABLE_YET, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_TRANSACTION_SIGNATURE_LEN_MISMATCH, SOLANA_ERROR__JSON_RPC__SCAN_ERROR, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_TRANSACTION_HISTORY_NOT_AVAILABLE, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_KEY_EXCLUDED_FROM_SECONDARY_INDEX, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_LONG_TERM_STORAGE_SLOT_SKIPPED, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_NO_SNAPSHOT, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_SLOT_SKIPPED, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_TRANSACTION_PRECOMPILE_VERIFICATION_FAILURE, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_NODE_UNHEALTHY, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_BLOCK_NOT_AVAILABLE, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_TRANSACTION_SIGNATURE_VERIFICATION_FAILURE, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_SEND_TRANSACTION_PREFLIGHT_FAILURE, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_BLOCK_CLEANED_UP, SOLANA_ERROR__ADDRESSES__INVALID_BYTE_LENGTH, SOLANA_ERROR__ADDRESSES__STRING_LENGTH_OUT_OF_RANGE, SOLANA_ERROR__ADDRESSES__INVALID_BASE58_ENCODED_ADDRESS, SOLANA_ERROR__ADDRESSES__INVALID_ED25519_PUBLIC_KEY, SOLANA_ERROR__ADDRESSES__MALFORMED_PDA, SOLANA_ERROR__ADDRESSES__PDA_BUMP_SEED_OUT_OF_RANGE, SOLANA_ERROR__ADDRESSES__MAX_NUMBER_OF_PDA_SEEDS_EXCEEDED, SOLANA_ERROR__ADDRESSES__MAX_PDA_SEED_LENGTH_EXCEEDED, SOLANA_ERROR__ADDRESSES__INVALID_SEEDS_POINT_ON_CURVE, SOLANA_ERROR__ADDRESSES__FAILED_TO_FIND_VIABLE_PDA_BUMP_SEED, SOLANA_ERROR__ADDRESSES__PDA_ENDS_WITH_PDA_MARKER, SOLANA_ERROR__ADDRESSES__INVALID_OFF_CURVE_ADDRESS, SOLANA_ERROR__ACCOUNTS__ACCOUNT_NOT_FOUND, SOLANA_ERROR__ACCOUNTS__ONE_OR_MORE_ACCOUNTS_NOT_FOUND, SOLANA_ERROR__ACCOUNTS__FAILED_TO_DECODE_ACCOUNT, SOLANA_ERROR__ACCOUNTS__EXPECTED_DECODED_ACCOUNT, SOLANA_ERROR__ACCOUNTS__EXPECTED_ALL_ACCOUNTS_TO_BE_DECODED, SOLANA_ERROR__SUBTLE_CRYPTO__DISALLOWED_IN_INSECURE_CONTEXT, SOLANA_ERROR__SUBTLE_CRYPTO__DIGEST_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__ED25519_ALGORITHM_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__EXPORT_FUNCTION_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__GENERATE_FUNCTION_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__SIGN_FUNCTION_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__VERIFY_FUNCTION_UNIMPLEMENTED, SOLANA_ERROR__SUBTLE_CRYPTO__CANNOT_EXPORT_NON_EXTRACTABLE_KEY, SOLANA_ERROR__CRYPTO__RANDOM_VALUES_FUNCTION_UNIMPLEMENTED, SOLANA_ERROR__KEYS__INVALID_KEY_PAIR_BYTE_LENGTH, SOLANA_ERROR__KEYS__INVALID_PRIVATE_KEY_BYTE_LENGTH, SOLANA_ERROR__KEYS__INVALID_SIGNATURE_BYTE_LENGTH, SOLANA_ERROR__KEYS__SIGNATURE_STRING_LENGTH_OUT_OF_RANGE, SOLANA_ERROR__KEYS__PUBLIC_KEY_MUST_MATCH_PRIVATE_KEY, SOLANA_ERROR__INSTRUCTION__EXPECTED_TO_HAVE_ACCOUNTS, SOLANA_ERROR__INSTRUCTION__EXPECTED_TO_HAVE_DATA, SOLANA_ERROR__INSTRUCTION__PROGRAM_ID_MISMATCH, SOLANA_ERROR__INSTRUCTION_ERROR__UNKNOWN, SOLANA_ERROR__INSTRUCTION_ERROR__GENERIC_ERROR, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_ARGUMENT, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_INSTRUCTION_DATA, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_ACCOUNT_DATA, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_DATA_TOO_SMALL, SOLANA_ERROR__INSTRUCTION_ERROR__INSUFFICIENT_FUNDS, SOLANA_ERROR__INSTRUCTION_ERROR__INCORRECT_PROGRAM_ID, SOLANA_ERROR__INSTRUCTION_ERROR__MISSING_REQUIRED_SIGNATURE, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_ALREADY_INITIALIZED, SOLANA_ERROR__INSTRUCTION_ERROR__UNINITIALIZED_ACCOUNT, SOLANA_ERROR__INSTRUCTION_ERROR__UNBALANCED_INSTRUCTION, SOLANA_ERROR__INSTRUCTION_ERROR__MODIFIED_PROGRAM_ID, SOLANA_ERROR__INSTRUCTION_ERROR__EXTERNAL_ACCOUNT_LAMPORT_SPEND, SOLANA_ERROR__INSTRUCTION_ERROR__EXTERNAL_ACCOUNT_DATA_MODIFIED, SOLANA_ERROR__INSTRUCTION_ERROR__READONLY_LAMPORT_CHANGE, SOLANA_ERROR__INSTRUCTION_ERROR__READONLY_DATA_MODIFIED, SOLANA_ERROR__INSTRUCTION_ERROR__DUPLICATE_ACCOUNT_INDEX, SOLANA_ERROR__INSTRUCTION_ERROR__EXECUTABLE_MODIFIED, SOLANA_ERROR__INSTRUCTION_ERROR__RENT_EPOCH_MODIFIED, SOLANA_ERROR__INSTRUCTION_ERROR__NOT_ENOUGH_ACCOUNT_KEYS, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_DATA_SIZE_CHANGED, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_NOT_EXECUTABLE, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_BORROW_FAILED, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_BORROW_OUTSTANDING, SOLANA_ERROR__INSTRUCTION_ERROR__DUPLICATE_ACCOUNT_OUT_OF_SYNC, SOLANA_ERROR__INSTRUCTION_ERROR__CUSTOM, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_ERROR, SOLANA_ERROR__INSTRUCTION_ERROR__EXECUTABLE_DATA_MODIFIED, SOLANA_ERROR__INSTRUCTION_ERROR__EXECUTABLE_LAMPORT_CHANGE, SOLANA_ERROR__INSTRUCTION_ERROR__EXECUTABLE_ACCOUNT_NOT_RENT_EXEMPT, SOLANA_ERROR__INSTRUCTION_ERROR__UNSUPPORTED_PROGRAM_ID, SOLANA_ERROR__INSTRUCTION_ERROR__CALL_DEPTH, SOLANA_ERROR__INSTRUCTION_ERROR__MISSING_ACCOUNT, SOLANA_ERROR__INSTRUCTION_ERROR__REENTRANCY_NOT_ALLOWED, SOLANA_ERROR__INSTRUCTION_ERROR__MAX_SEED_LENGTH_EXCEEDED, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_SEEDS, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_REALLOC, SOLANA_ERROR__INSTRUCTION_ERROR__COMPUTATIONAL_BUDGET_EXCEEDED, SOLANA_ERROR__INSTRUCTION_ERROR__PRIVILEGE_ESCALATION, SOLANA_ERROR__INSTRUCTION_ERROR__PROGRAM_ENVIRONMENT_SETUP_FAILURE, SOLANA_ERROR__INSTRUCTION_ERROR__PROGRAM_FAILED_TO_COMPLETE, SOLANA_ERROR__INSTRUCTION_ERROR__PROGRAM_FAILED_TO_COMPILE, SOLANA_ERROR__INSTRUCTION_ERROR__IMMUTABLE, SOLANA_ERROR__INSTRUCTION_ERROR__INCORRECT_AUTHORITY, SOLANA_ERROR__INSTRUCTION_ERROR__BORSH_IO_ERROR, SOLANA_ERROR__INSTRUCTION_ERROR__ACCOUNT_NOT_RENT_EXEMPT, SOLANA_ERROR__INSTRUCTION_ERROR__INVALID_ACCOUNT_OWNER, SOLANA_ERROR__INSTRUCTION_ERROR__ARITHMETIC_OVERFLOW, SOLANA_ERROR__INSTRUCTION_ERROR__UNSUPPORTED_SYSVAR, SOLANA_ERROR__INSTRUCTION_ERROR__ILLEGAL_OWNER, SOLANA_ERROR__INSTRUCTION_ERROR__MAX_ACCOUNTS_DATA_ALLOCATIONS_EXCEEDED, SOLANA_ERROR__INSTRUCTION_ERROR__MAX_ACCOUNTS_EXCEEDED, SOLANA_ERROR__INSTRUCTION_ERROR__MAX_INSTRUCTION_TRACE_LENGTH_EXCEEDED, SOLANA_ERROR__INSTRUCTION_ERROR__BUILTIN_PROGRAMS_MUST_CONSUME_COMPUTE_UNITS, SOLANA_ERROR__SIGNER__ADDRESS_CANNOT_HAVE_MULTIPLE_SIGNERS, SOLANA_ERROR__SIGNER__EXPECTED_KEY_PAIR_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_MESSAGE_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_MESSAGE_MODIFYING_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_MESSAGE_PARTIAL_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_TRANSACTION_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_TRANSACTION_MODIFYING_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_TRANSACTION_PARTIAL_SIGNER, SOLANA_ERROR__SIGNER__EXPECTED_TRANSACTION_SENDING_SIGNER, SOLANA_ERROR__SIGNER__TRANSACTION_CANNOT_HAVE_MULTIPLE_SENDING_SIGNERS, SOLANA_ERROR__SIGNER__TRANSACTION_SENDING_SIGNER_MISSING, SOLANA_ERROR__SIGNER__WALLET_MULTISIGN_UNIMPLEMENTED, SOLANA_ERROR__TRANSACTION__INVOKED_PROGRAMS_CANNOT_PAY_FEES, SOLANA_ERROR__TRANSACTION__INVOKED_PROGRAMS_MUST_NOT_BE_WRITABLE, SOLANA_ERROR__TRANSACTION__EXPECTED_BLOCKHASH_LIFETIME, SOLANA_ERROR__TRANSACTION__EXPECTED_NONCE_LIFETIME, SOLANA_ERROR__TRANSACTION__VERSION_NUMBER_OUT_OF_RANGE, SOLANA_ERROR__TRANSACTION__FAILED_TO_DECOMPILE_ADDRESS_LOOKUP_TABLE_CONTENTS_MISSING, SOLANA_ERROR__TRANSACTION__FAILED_TO_DECOMPILE_ADDRESS_LOOKUP_TABLE_INDEX_OUT_OF_RANGE, SOLANA_ERROR__TRANSACTION__FAILED_TO_DECOMPILE_INSTRUCTION_PROGRAM_ADDRESS_NOT_FOUND, SOLANA_ERROR__TRANSACTION__FAILED_TO_DECOMPILE_FEE_PAYER_MISSING, SOLANA_ERROR__TRANSACTION__SIGNATURES_MISSING, SOLANA_ERROR__TRANSACTION__ADDRESS_MISSING, SOLANA_ERROR__TRANSACTION__FEE_PAYER_MISSING, SOLANA_ERROR__TRANSACTION__FEE_PAYER_SIGNATURE_MISSING, SOLANA_ERROR__TRANSACTION__INVALID_NONCE_TRANSACTION_INSTRUCTIONS_MISSING, SOLANA_ERROR__TRANSACTION__INVALID_NONCE_TRANSACTION_FIRST_INSTRUCTION_MUST_BE_ADVANCE_NONCE, SOLANA_ERROR__TRANSACTION__ADDRESSES_CANNOT_SIGN_TRANSACTION, SOLANA_ERROR__TRANSACTION__CANNOT_ENCODE_WITH_EMPTY_SIGNATURES, SOLANA_ERROR__TRANSACTION__MESSAGE_SIGNATURES_MISMATCH, SOLANA_ERROR__TRANSACTION__FAILED_TO_ESTIMATE_COMPUTE_LIMIT, SOLANA_ERROR__TRANSACTION__FAILED_WHEN_SIMULATING_TO_ESTIMATE_COMPUTE_LIMIT, SOLANA_ERROR__TRANSACTION__EXCEEDS_SIZE_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__UNKNOWN, SOLANA_ERROR__TRANSACTION_ERROR__ACCOUNT_IN_USE, SOLANA_ERROR__TRANSACTION_ERROR__ACCOUNT_LOADED_TWICE, SOLANA_ERROR__TRANSACTION_ERROR__ACCOUNT_NOT_FOUND, SOLANA_ERROR__TRANSACTION_ERROR__PROGRAM_ACCOUNT_NOT_FOUND, SOLANA_ERROR__TRANSACTION_ERROR__INSUFFICIENT_FUNDS_FOR_FEE, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_ACCOUNT_FOR_FEE, SOLANA_ERROR__TRANSACTION_ERROR__ALREADY_PROCESSED, SOLANA_ERROR__TRANSACTION_ERROR__BLOCKHASH_NOT_FOUND, SOLANA_ERROR__TRANSACTION_ERROR__CALL_CHAIN_TOO_DEEP, SOLANA_ERROR__TRANSACTION_ERROR__MISSING_SIGNATURE_FOR_FEE, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_ACCOUNT_INDEX, SOLANA_ERROR__TRANSACTION_ERROR__SIGNATURE_FAILURE, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_PROGRAM_FOR_EXECUTION, SOLANA_ERROR__TRANSACTION_ERROR__SANITIZE_FAILURE, SOLANA_ERROR__TRANSACTION_ERROR__CLUSTER_MAINTENANCE, SOLANA_ERROR__TRANSACTION_ERROR__ACCOUNT_BORROW_OUTSTANDING, SOLANA_ERROR__TRANSACTION_ERROR__WOULD_EXCEED_MAX_BLOCK_COST_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__UNSUPPORTED_VERSION, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_WRITABLE_ACCOUNT, SOLANA_ERROR__TRANSACTION_ERROR__WOULD_EXCEED_MAX_ACCOUNT_COST_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__WOULD_EXCEED_ACCOUNT_DATA_BLOCK_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__TOO_MANY_ACCOUNT_LOCKS, SOLANA_ERROR__TRANSACTION_ERROR__ADDRESS_LOOKUP_TABLE_NOT_FOUND, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_ADDRESS_LOOKUP_TABLE_OWNER, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_ADDRESS_LOOKUP_TABLE_DATA, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_ADDRESS_LOOKUP_TABLE_INDEX, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_RENT_PAYING_ACCOUNT, SOLANA_ERROR__TRANSACTION_ERROR__WOULD_EXCEED_MAX_VOTE_COST_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__WOULD_EXCEED_ACCOUNT_DATA_TOTAL_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__DUPLICATE_INSTRUCTION, SOLANA_ERROR__TRANSACTION_ERROR__INSUFFICIENT_FUNDS_FOR_RENT, SOLANA_ERROR__TRANSACTION_ERROR__MAX_LOADED_ACCOUNTS_DATA_SIZE_EXCEEDED, SOLANA_ERROR__TRANSACTION_ERROR__INVALID_LOADED_ACCOUNTS_DATA_SIZE_LIMIT, SOLANA_ERROR__TRANSACTION_ERROR__RESANITIZATION_NEEDED, SOLANA_ERROR__TRANSACTION_ERROR__PROGRAM_EXECUTION_TEMPORARILY_RESTRICTED, SOLANA_ERROR__TRANSACTION_ERROR__UNBALANCED_TRANSACTION, SOLANA_ERROR__CODECS__CANNOT_DECODE_EMPTY_BYTE_ARRAY, SOLANA_ERROR__CODECS__INVALID_BYTE_LENGTH, SOLANA_ERROR__CODECS__EXPECTED_FIXED_LENGTH, SOLANA_ERROR__CODECS__EXPECTED_VARIABLE_LENGTH, SOLANA_ERROR__CODECS__ENCODER_DECODER_SIZE_COMPATIBILITY_MISMATCH, SOLANA_ERROR__CODECS__ENCODER_DECODER_FIXED_SIZE_MISMATCH, SOLANA_ERROR__CODECS__ENCODER_DECODER_MAX_SIZE_MISMATCH, SOLANA_ERROR__CODECS__INVALID_NUMBER_OF_ITEMS, SOLANA_ERROR__CODECS__ENUM_DISCRIMINATOR_OUT_OF_RANGE, SOLANA_ERROR__CODECS__INVALID_DISCRIMINATED_UNION_VARIANT, SOLANA_ERROR__CODECS__INVALID_ENUM_VARIANT, SOLANA_ERROR__CODECS__NUMBER_OUT_OF_RANGE, SOLANA_ERROR__CODECS__INVALID_STRING_FOR_BASE, SOLANA_ERROR__CODECS__EXPECTED_POSITIVE_BYTE_LENGTH, SOLANA_ERROR__CODECS__OFFSET_OUT_OF_RANGE, SOLANA_ERROR__CODECS__INVALID_LITERAL_UNION_VARIANT, SOLANA_ERROR__CODECS__LITERAL_UNION_DISCRIMINATOR_OUT_OF_RANGE, SOLANA_ERROR__CODECS__UNION_VARIANT_OUT_OF_RANGE, SOLANA_ERROR__CODECS__INVALID_CONSTANT, SOLANA_ERROR__CODECS__EXPECTED_ZERO_VALUE_TO_MATCH_ITEM_FIXED_SIZE, SOLANA_ERROR__CODECS__ENCODED_BYTES_MUST_NOT_INCLUDE_SENTINEL, SOLANA_ERROR__CODECS__SENTINEL_MISSING_IN_DECODED_BYTES, SOLANA_ERROR__CODECS__CANNOT_USE_LEXICAL_VALUES_AS_ENUM_DISCRIMINATORS, SOLANA_ERROR__RPC__INTEGER_OVERFLOW, SOLANA_ERROR__RPC__TRANSPORT_HTTP_HEADER_FORBIDDEN, SOLANA_ERROR__RPC__TRANSPORT_HTTP_ERROR, SOLANA_ERROR__RPC__API_PLAN_MISSING_FOR_RPC_METHOD, SOLANA_ERROR__RPC_SUBSCRIPTIONS__CANNOT_CREATE_SUBSCRIPTION_PLAN, SOLANA_ERROR__RPC_SUBSCRIPTIONS__EXPECTED_SERVER_SUBSCRIPTION_ID, SOLANA_ERROR__RPC_SUBSCRIPTIONS__CHANNEL_CLOSED_BEFORE_MESSAGE_BUFFERED, SOLANA_ERROR__RPC_SUBSCRIPTIONS__CHANNEL_CONNECTION_CLOSED, SOLANA_ERROR__RPC_SUBSCRIPTIONS__CHANNEL_FAILED_TO_CONNECT, SOLANA_ERROR__INVARIANT_VIOLATION__SUBSCRIPTION_ITERATOR_STATE_MISSING, SOLANA_ERROR__INVARIANT_VIOLATION__SUBSCRIPTION_ITERATOR_MUST_NOT_POLL_BEFORE_RESOLVING_EXISTING_MESSAGE_PROMISE, SOLANA_ERROR__INVARIANT_VIOLATION__CACHED_ABORTABLE_ITERABLE_CACHE_ENTRY_MISSING, SOLANA_ERROR__INVARIANT_VIOLATION__SWITCH_MUST_BE_EXHAUSTIVE, SOLANA_ERROR__INVARIANT_VIOLATION__DATA_PUBLISHER_CHANNEL_UNIMPLEMENTED, SolanaErrorMessages, START_INDEX, TYPE, SolanaError;
   var init_index_browser = __esm({
-    "node_modules/@solana/web3.js/node_modules/@solana/errors/dist/index.browser.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/errors/dist/index.browser.mjs"() {
       SOLANA_ERROR__BLOCK_HEIGHT_EXCEEDED = 1;
       SOLANA_ERROR__INVALID_NONCE = 2;
       SOLANA_ERROR__NONCE_ACCOUNT_NOT_FOUND = 3;
@@ -31810,7 +31810,7 @@
     }
   });
 
-  // node_modules/@solana/web3.js/node_modules/@solana/codecs-core/dist/index.browser.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/codecs-core/dist/index.browser.mjs
   function getEncodedSize(value, encoder) {
     return "fixedSize" in encoder ? encoder.fixedSize : encoder.getSizeFromValue(value);
   }
@@ -31876,12 +31876,12 @@
     }
   }
   var init_index_browser2 = __esm({
-    "node_modules/@solana/web3.js/node_modules/@solana/codecs-core/dist/index.browser.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/codecs-core/dist/index.browser.mjs"() {
       init_index_browser();
     }
   });
 
-  // node_modules/@solana/web3.js/node_modules/@solana/codecs-numbers/dist/index.browser.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/codecs-numbers/dist/index.browser.mjs
   function assertNumberIsBetweenForCodec(codecDescription, min, max, value) {
     if (value < min || value > max) {
       throw new SolanaError(SOLANA_ERROR__CODECS__NUMBER_OUT_OF_RANGE, {
@@ -31927,7 +31927,7 @@
   }
   var getU64Encoder, getU64Decoder, getU64Codec;
   var init_index_browser3 = __esm({
-    "node_modules/@solana/web3.js/node_modules/@solana/codecs-numbers/dist/index.browser.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/node_modules/@solana/codecs-numbers/dist/index.browser.mjs"() {
       init_index_browser();
       init_index_browser2();
       getU64Encoder = (config = {}) => numberEncoderFactory({
@@ -31947,7 +31947,7 @@
     }
   });
 
-  // node_modules/superstruct/dist/index.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/superstruct/dist/index.mjs
   function isIterable(x) {
     return isObject(x) && typeof x[Symbol.iterator] === "function";
   }
@@ -32280,7 +32280,7 @@
   }
   var StructError, Struct;
   var init_dist = __esm({
-    "node_modules/superstruct/dist/index.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/superstruct/dist/index.mjs"() {
       StructError = class extends TypeError {
         constructor(failure, failures) {
           let cached;
@@ -32364,7 +32364,7 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/rng.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/rng.js
   function rng() {
     if (!getRandomValues) {
       getRandomValues = typeof crypto !== "undefined" && crypto.getRandomValues && crypto.getRandomValues.bind(crypto) || typeof msCrypto !== "undefined" && typeof msCrypto.getRandomValues === "function" && msCrypto.getRandomValues.bind(msCrypto);
@@ -32376,32 +32376,32 @@
   }
   var getRandomValues, rnds8;
   var init_rng = __esm({
-    "node_modules/uuid/dist/esm-browser/rng.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/rng.js"() {
       rnds8 = new Uint8Array(16);
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/regex.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/regex.js
   var regex_default;
   var init_regex = __esm({
-    "node_modules/uuid/dist/esm-browser/regex.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/regex.js"() {
       regex_default = /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}|00000000-0000-0000-0000-000000000000)$/i;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/validate.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/validate.js
   function validate2(uuid) {
     return typeof uuid === "string" && regex_default.test(uuid);
   }
   var validate_default;
   var init_validate = __esm({
-    "node_modules/uuid/dist/esm-browser/validate.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/validate.js"() {
       init_regex();
       validate_default = validate2;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/stringify.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/stringify.js
   function stringify(arr) {
     var offset2 = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : 0;
     var uuid = (byteToHex[arr[offset2 + 0]] + byteToHex[arr[offset2 + 1]] + byteToHex[arr[offset2 + 2]] + byteToHex[arr[offset2 + 3]] + "-" + byteToHex[arr[offset2 + 4]] + byteToHex[arr[offset2 + 5]] + "-" + byteToHex[arr[offset2 + 6]] + byteToHex[arr[offset2 + 7]] + "-" + byteToHex[arr[offset2 + 8]] + byteToHex[arr[offset2 + 9]] + "-" + byteToHex[arr[offset2 + 10]] + byteToHex[arr[offset2 + 11]] + byteToHex[arr[offset2 + 12]] + byteToHex[arr[offset2 + 13]] + byteToHex[arr[offset2 + 14]] + byteToHex[arr[offset2 + 15]]).toLowerCase();
@@ -32412,7 +32412,7 @@
   }
   var byteToHex, i, stringify_default;
   var init_stringify = __esm({
-    "node_modules/uuid/dist/esm-browser/stringify.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/stringify.js"() {
       init_validate();
       byteToHex = [];
       for (i = 0; i < 256; ++i) {
@@ -32422,7 +32422,7 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/v1.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v1.js
   function v1(options, buf, offset2) {
     var i = buf && offset2 || 0;
     var b = buf || new Array(16);
@@ -32473,7 +32473,7 @@
   }
   var _nodeId, _clockseq, _lastMSecs, _lastNSecs, v1_default;
   var init_v1 = __esm({
-    "node_modules/uuid/dist/esm-browser/v1.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v1.js"() {
       init_rng();
       init_stringify();
       _lastMSecs = 0;
@@ -32482,7 +32482,7 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/parse.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/parse.js
   function parse(uuid) {
     if (!validate_default(uuid)) {
       throw TypeError("Invalid UUID");
@@ -32509,13 +32509,13 @@
   }
   var parse_default;
   var init_parse = __esm({
-    "node_modules/uuid/dist/esm-browser/parse.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/parse.js"() {
       init_validate();
       parse_default = parse;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/v35.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v35.js
   function stringToBytes(str) {
     str = unescape(encodeURIComponent(str));
     var bytes = [];
@@ -32560,7 +32560,7 @@
   }
   var DNS, URL2;
   var init_v35 = __esm({
-    "node_modules/uuid/dist/esm-browser/v35.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v35.js"() {
       init_stringify();
       init_parse();
       DNS = "6ba7b810-9dad-11d1-80b4-00c04fd430c8";
@@ -32568,7 +32568,7 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/md5.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/md5.js
   function md5(bytes) {
     if (typeof bytes === "string") {
       var msg = unescape(encodeURIComponent(bytes));
@@ -32712,15 +32712,15 @@
   }
   var md5_default;
   var init_md5 = __esm({
-    "node_modules/uuid/dist/esm-browser/md5.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/md5.js"() {
       md5_default = md5;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/v3.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v3.js
   var v3, v3_default;
   var init_v3 = __esm({
-    "node_modules/uuid/dist/esm-browser/v3.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v3.js"() {
       init_v35();
       init_md5();
       v3 = v35_default("v3", 48, md5_default);
@@ -32728,7 +32728,7 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/v4.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v4.js
   function v4(options, buf, offset2) {
     options = options || {};
     var rnds = options.random || (options.rng || rng)();
@@ -32745,14 +32745,14 @@
   }
   var v4_default;
   var init_v4 = __esm({
-    "node_modules/uuid/dist/esm-browser/v4.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v4.js"() {
       init_rng();
       init_stringify();
       v4_default = v4;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/sha1.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/sha1.js
   function f(s, x, y, z) {
     switch (s) {
       case 0:
@@ -32826,15 +32826,15 @@
   }
   var sha1_default;
   var init_sha1 = __esm({
-    "node_modules/uuid/dist/esm-browser/sha1.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/sha1.js"() {
       sha1_default = sha1;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/v5.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v5.js
   var v5, v5_default;
   var init_v5 = __esm({
-    "node_modules/uuid/dist/esm-browser/v5.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/v5.js"() {
       init_v35();
       init_sha1();
       v5 = v35_default("v5", 80, sha1_default);
@@ -32842,15 +32842,15 @@
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/nil.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/nil.js
   var nil_default;
   var init_nil = __esm({
-    "node_modules/uuid/dist/esm-browser/nil.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/nil.js"() {
       nil_default = "00000000-0000-0000-0000-000000000000";
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/version.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/version.js
   function version(uuid) {
     if (!validate_default(uuid)) {
       throw TypeError("Invalid UUID");
@@ -32859,13 +32859,13 @@
   }
   var version_default;
   var init_version = __esm({
-    "node_modules/uuid/dist/esm-browser/version.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/version.js"() {
       init_validate();
       version_default = version;
     }
   });
 
-  // node_modules/uuid/dist/esm-browser/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/index.js
   var esm_browser_exports = {};
   __export(esm_browser_exports, {
     NIL: () => nil_default,
@@ -32879,7 +32879,7 @@
     version: () => version_default
   });
   var init_esm_browser = __esm({
-    "node_modules/uuid/dist/esm-browser/index.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/uuid/dist/esm-browser/index.js"() {
       init_v1();
       init_v3();
       init_v4();
@@ -32892,9 +32892,9 @@
     }
   });
 
-  // node_modules/jayson/lib/generateRequest.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/jayson/lib/generateRequest.js
   var require_generateRequest = __commonJS({
-    "node_modules/jayson/lib/generateRequest.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/jayson/lib/generateRequest.js"(exports, module) {
       "use strict";
       var uuid = (init_esm_browser(), __toCommonJS(esm_browser_exports)).v4;
       var generateRequest = function(method, params, id, options) {
@@ -32936,9 +32936,9 @@
     }
   });
 
-  // node_modules/jayson/lib/client/browser/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/jayson/lib/client/browser/index.js
   var require_browser = __commonJS({
-    "node_modules/jayson/lib/client/browser/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/jayson/lib/client/browser/index.js"(exports, module) {
       "use strict";
       var uuid = (init_esm_browser(), __toCommonJS(esm_browser_exports)).v4;
       var generateRequest = require_generateRequest();
@@ -33043,9 +33043,9 @@
     }
   });
 
-  // node_modules/eventemitter3/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/eventemitter3/index.js
   var require_eventemitter3 = __commonJS({
-    "node_modules/eventemitter3/index.js"(exports, module) {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/eventemitter3/index.js"(exports, module) {
       "use strict";
       var has = Object.prototype.hasOwnProperty;
       var prefix = "~";
@@ -33205,21 +33205,21 @@
     }
   });
 
-  // node_modules/eventemitter3/index.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/eventemitter3/index.mjs
   var import_index;
   var init_eventemitter3 = __esm({
-    "node_modules/eventemitter3/index.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/eventemitter3/index.mjs"() {
       import_index = __toESM(require_eventemitter3(), 1);
     }
   });
 
-  // node_modules/rpc-websockets/dist/index.browser.mjs
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/rpc-websockets/dist/index.browser.mjs
   function WebSocket(address, options) {
     return new WebSocketBrowserImpl(address, options);
   }
   var import_buffer, WebSocketBrowserImpl, DefaultDataPack, CommonClient;
   var init_index_browser4 = __esm({
-    "node_modules/rpc-websockets/dist/index.browser.mjs"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/rpc-websockets/dist/index.browser.mjs"() {
       import_buffer = __toESM(require_buffer(), 1);
       init_eventemitter3();
       WebSocketBrowserImpl = class extends import_index.default {
@@ -33606,7 +33606,7 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/sha3.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha3.js
   function keccakP(s, rounds = 24) {
     const B = new Uint32Array(5 * 2);
     for (let round = 24 - rounds; round < 24; round++) {
@@ -33649,7 +33649,7 @@
   }
   var _0n6, _1n6, _2n4, _7n2, _256n, _0x71n, SHA3_PI, SHA3_ROTL, _SHA3_IOTA, IOTAS, SHA3_IOTA_H, SHA3_IOTA_L, rotlH, rotlL, Keccak, gen, keccak_256;
   var init_sha3 = __esm({
-    "node_modules/@noble/hashes/esm/sha3.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/sha3.js"() {
       init_u64();
       init_utils();
       _0n6 = BigInt(0);
@@ -33794,10 +33794,10 @@
     }
   });
 
-  // node_modules/@noble/hashes/esm/hmac.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/hmac.js
   var HMAC, hmac;
   var init_hmac = __esm({
-    "node_modules/@noble/hashes/esm/hmac.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/hashes/esm/hmac.js"() {
       init_utils();
       HMAC = class extends Hash {
         constructor(hash, _key) {
@@ -33868,7 +33868,7 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/abstract/weierstrass.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/weierstrass.js
   function _splitEndoScalar(k, basis, n) {
     const [[a1, b1], [a2, b2]] = basis;
     const c1 = divNearest(b2 * k, n);
@@ -34772,7 +34772,7 @@
   }
   var divNearest, DERErr, DER, _0n7, _1n7, _2n5, _3n3, _4n2;
   var init_weierstrass = __esm({
-    "node_modules/@noble/curves/esm/abstract/weierstrass.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/abstract/weierstrass.js"() {
       init_hmac();
       init_utils();
       init_utils2();
@@ -34892,18 +34892,18 @@
     }
   });
 
-  // node_modules/@noble/curves/esm/_shortw_utils.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/_shortw_utils.js
   function createCurve(curveDef, defHash) {
     const create2 = (hash) => weierstrass({ ...curveDef, hash });
     return { ...create2(defHash), create: create2 };
   }
   var init_shortw_utils = __esm({
-    "node_modules/@noble/curves/esm/_shortw_utils.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/_shortw_utils.js"() {
       init_weierstrass();
     }
   });
 
-  // node_modules/@noble/curves/esm/secp256k1.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/secp256k1.js
   function sqrtMod(y) {
     const P = secp256k1_CURVE.p;
     const _3n4 = BigInt(3), _6n = BigInt(6), _11n = BigInt(11), _22n = BigInt(22);
@@ -34928,7 +34928,7 @@
   }
   var secp256k1_CURVE, secp256k1_ENDO, _2n6, Fpk1, secp256k1;
   var init_secp256k1 = __esm({
-    "node_modules/@noble/curves/esm/secp256k1.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@noble/curves/esm/secp256k1.js"() {
       init_sha2();
       init_shortw_utils();
       init_modular();
@@ -34954,7 +34954,7 @@
     }
   });
 
-  // node_modules/@solana/web3.js/lib/index.browser.esm.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/lib/index.browser.esm.js
   function isOnCurve(publicKey2) {
     try {
       ed25519.ExtendedPoint.fromHex(publicKey2);
@@ -35434,7 +35434,7 @@
   }
   var import_buffer2, import_bn, import_bs58, import_borsh, BufferLayout, import_buffer_layout, import_browser, generatePrivateKey, generateKeypair, getPublicKey, sign, verify, toBuffer, Struct2, SOLANA_SCHEMA, _PublicKey, MAX_SEED_LENGTH, PUBLIC_KEY_LENGTH, uniquePublicKeyCounter, PublicKey, BPF_LOADER_DEPRECATED_PROGRAM_ID, PACKET_DATA_SIZE, VERSION_PREFIX_MASK, SIGNATURE_LENGTH_IN_BYTES, TransactionExpiredBlockheightExceededError, TransactionExpiredTimeoutError, TransactionExpiredNonceInvalidError, MessageAccountKeys, publicKey, rustString, authorized, lockup, voteInit, voteAuthorizeWithSeedArgs, CompiledKeys, END_OF_BUFFER_ERROR_MESSAGE, Message, MessageV0, TransactionStatus, DEFAULT_SIGNATURE, TransactionInstruction, Transaction, NUM_TICKS_PER_SECOND, DEFAULT_TICKS_PER_SLOT, NUM_SLOTS_PER_SECOND, MS_PER_SLOT, SYSVAR_CLOCK_PUBKEY, SYSVAR_EPOCH_SCHEDULE_PUBKEY, SYSVAR_INSTRUCTIONS_PUBKEY, SYSVAR_RECENT_BLOCKHASHES_PUBKEY, SYSVAR_RENT_PUBKEY, SYSVAR_REWARDS_PUBKEY, SYSVAR_SLOT_HASHES_PUBKEY, SYSVAR_SLOT_HISTORY_PUBKEY, SYSVAR_STAKE_HISTORY_PUBKEY, SendTransactionError, SolanaJSONRPCError, FeeCalculatorLayout, NonceAccountLayout, NONCE_ACCOUNT_LENGTH, NonceAccount, SYSTEM_INSTRUCTION_LAYOUTS, SystemProgram, CHUNK_SIZE, Loader2, BPF_LOADER_PROGRAM_ID, fastStableStringify$1, hasRequiredFastStableStringify, fastStableStringifyExports, fastStableStringify, MINIMUM_SLOT_PER_EPOCH, EpochSchedule, fetchImpl, RpcWebSocketClient, LOOKUP_TABLE_META_SIZE, AddressLookupTableAccount, LookupTableMetaLayout, URL_RE, PublicKeyFromString, RawAccountDataResult, BufferFromRawAccountData, BLOCKHASH_CACHE_TIMEOUT_MS, UnknownRpcResult, GetInflationGovernorResult, GetInflationRewardResult, GetRecentPrioritizationFeesResult, GetInflationRateResult, GetEpochInfoResult, GetEpochScheduleResult, GetLeaderScheduleResult, TransactionErrorResult, SignatureStatusResult, SignatureReceivedResult, VersionResult, ParsedInstructionStruct, PartiallyDecodedInstructionStruct, SimulatedTransactionResponseStruct, BlockProductionResponseStruct, GetInflationGovernorRpcResult, GetInflationRateRpcResult, GetRecentPrioritizationFeesRpcResult, GetEpochInfoRpcResult, GetEpochScheduleRpcResult, GetLeaderScheduleRpcResult, SlotRpcResult, GetSupplyRpcResult, TokenAmountResult, GetTokenLargestAccountsResult, GetTokenAccountsByOwner, ParsedAccountDataResult, GetParsedTokenAccountsByOwner, GetLargestAccountsRpcResult, AccountInfoResult, KeyedAccountInfoResult, ParsedOrRawAccountData, ParsedAccountInfoResult, KeyedParsedAccountInfoResult, StakeActivationResult, GetConfirmedSignaturesForAddress2RpcResult, GetSignaturesForAddressRpcResult, AccountNotificationResult, ProgramAccountInfoResult, ProgramAccountNotificationResult, SlotInfoResult, SlotNotificationResult, SlotUpdateResult, SlotUpdateNotificationResult, SignatureNotificationResult, RootNotificationResult, ContactInfoResult, VoteAccountInfoResult, GetVoteAccounts, ConfirmationStatus, SignatureStatusResponse, GetSignatureStatusesRpcResult, GetMinimumBalanceForRentExemptionRpcResult, AddressTableLookupStruct, ConfirmedTransactionResult, AnnotatedAccountKey, ConfirmedTransactionAccountsModeResult, ParsedInstructionResult, RawInstructionResult, InstructionResult, UnknownInstructionResult, ParsedOrRawInstruction, ParsedConfirmedTransactionResult, TokenBalanceResult, LoadedAddressesResult, ConfirmedTransactionMetaResult, ParsedConfirmedTransactionMetaResult, TransactionVersionStruct, RewardsResult, GetBlockRpcResult, GetNoneModeBlockRpcResult, GetAccountsModeBlockRpcResult, GetParsedBlockRpcResult, GetParsedAccountsModeBlockRpcResult, GetParsedNoneModeBlockRpcResult, GetConfirmedBlockRpcResult, GetBlockSignaturesRpcResult, GetTransactionRpcResult, GetParsedTransactionRpcResult, GetLatestBlockhashRpcResult, IsBlockhashValidRpcResult, PerfSampleResult, GetRecentPerformanceSamplesRpcResult, GetFeeCalculatorRpcResult, RequestAirdropRpcResult, SendTransactionRpcResult, LogsResult, LogsNotificationResult, COMMON_HTTP_HEADERS, Connection, Keypair, LOOKUP_TABLE_INSTRUCTION_LAYOUTS, AddressLookupTableProgram, COMPUTE_BUDGET_INSTRUCTION_LAYOUTS, ComputeBudgetProgram, PRIVATE_KEY_BYTES$1, PUBLIC_KEY_BYTES$1, SIGNATURE_BYTES, ED25519_INSTRUCTION_LAYOUT, Ed25519Program, ecdsaSign, publicKeyCreate, PRIVATE_KEY_BYTES, ETHEREUM_ADDRESS_BYTES, PUBLIC_KEY_BYTES, SIGNATURE_OFFSETS_SERIALIZED_SIZE, SECP256K1_INSTRUCTION_LAYOUT, Secp256k1Program, _Lockup, STAKE_CONFIG_ID, Lockup, STAKE_INSTRUCTION_LAYOUTS, StakeAuthorizationLayout, StakeProgram, VOTE_INSTRUCTION_LAYOUTS, VoteAuthorizationLayout, VoteProgram, VALIDATOR_INFO_KEY, InfoString, VOTE_PROGRAM_ID, VoteAccountLayout;
   var init_index_browser_esm = __esm({
-    "node_modules/@solana/web3.js/lib/index.browser.esm.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/@solana/web3.js/lib/index.browser.esm.js"() {
       import_buffer2 = __toESM(require_buffer());
       init_ed25519();
       import_bn = __toESM(require_bn());
@@ -42673,7 +42673,7 @@ Message: ${transactionMessage}.
     }
   });
 
-  // node_modules/base-x/src/esm/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/base-x/src/esm/index.js
   function base(ALPHABET2) {
     if (ALPHABET2.length >= 255) {
       throw new TypeError("Alphabet too long");
@@ -42804,15 +42804,15 @@ Message: ${transactionMessage}.
   }
   var esm_default;
   var init_esm = __esm({
-    "node_modules/base-x/src/esm/index.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/base-x/src/esm/index.js"() {
       esm_default = base;
     }
   });
 
-  // node_modules/bs58/src/esm/index.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/bs58/src/esm/index.js
   var ALPHABET, esm_default2;
   var init_esm2 = __esm({
-    "node_modules/bs58/src/esm/index.js"() {
+    "../HoneyBound-BEE-X1X-Integration-v1/node_modules/bs58/src/esm/index.js"() {
       init_esm();
       ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
       esm_default2 = esm_default(ALPHABET);
@@ -43416,7 +43416,8 @@ X1 Blockchain`)
     claimReadinessFromSession: () => claimReadinessFromSession,
     createBrowserGateway: () => createBrowserGateway,
     prepareSimulatedLegacyTransaction: () => prepareSimulatedLegacyTransaction,
-    simulateLegacyTransaction: () => simulateLegacyTransaction
+    simulateLegacyTransaction: () => simulateLegacyTransaction,
+    verifyFinalizedClaimRecord: () => verifyFinalizedClaimRecord
   });
   async function prepareSimulatedLegacyTransaction(connection, prepare, {
     attempts = 5,
@@ -43531,7 +43532,7 @@ X1 Blockchain`)
         const prepared = await prepareContinueTransaction({ connection, player: playerKey, wave });
         return submit({ action: "continue", wave, current: { playerKey }, ...prepared, hooks });
       },
-      async getStatus(signature, expectedMessage = null) {
+      async getStatus(signature, expectedMessage = null, claimVerification = null) {
         if (!isValidSignature(signature)) throw new Error("Invalid transaction signature");
         const response = await connection.getSignatureStatuses([signature], { searchTransactionHistory: true }), status = response.value[0];
         const confirmed = status?.confirmationStatus === "confirmed" || status?.confirmationStatus === "finalized";
@@ -43539,7 +43540,17 @@ X1 Blockchain`)
         const landed = await connection.getTransaction(signature, { commitment: "finalized", maxSupportedTransactionVersion: 0 });
         if (!landed) return { signature, confirmed: true, finalized: false, error: null, exactMessage: false };
         const landedMessage = import_buffer7.Buffer.from(landed.transaction.message.serialize()).toString("base64");
-        return { signature, confirmed: true, finalized: true, error: landed.meta?.err || status?.err || null, exactMessage: Boolean(expectedMessage) && landedMessage === expectedMessage, landedMessage };
+        const error2 = landed.meta?.err || status?.err || null;
+        let claimSettlement = null, settlementError = null;
+        if (!error2 && claimVerification) {
+          try {
+            const verified = verifyFinalizedClaimRecord({ record: landed, ...claimVerification });
+            claimSettlement = { beeBurned: verified.beeBurned.toString(), x1xMinted: verified.x1xMinted.toString() };
+          } catch (cause) {
+            settlementError = cause instanceof Error ? cause.message : String(cause);
+          }
+        }
+        return { signature, confirmed: true, finalized: true, error: error2, exactMessage: Boolean(expectedMessage) && landedMessage === expectedMessage, landedMessage, claimSettlement, settlementError };
       },
       async getContinueStatus(signature, expectedMessage, verification) {
         if (!isValidSignature(signature)) throw new Error("Invalid transaction signature");
@@ -43632,11 +43643,11 @@ X1 Blockchain`)
       async session() {
         const info = await connection.getAccountInfo(beeSessionPda(key2())[0], "finalized");
         const decoded = decodeBeeSession(info, key2());
-        return decoded && { player: decoded.player, startSlot: decoded.startSlot, nextWave: decoded.nextWave, active: decoded.active };
+        return decoded && { player: decoded.player, nextWave: decoded.nextWave, active: decoded.active };
       }
     };
   }
-  var import_buffer7, ASSOCIATED_TOKEN_PROGRAM, BEE_MIN_SLOTS_PER_WAVE, associatedTokenAddress, claimReadinessFromSession, createAtaInstruction2, buildClaimLaneInstructions, simulateLegacyTransaction, simulationFailure, withRpcTimeout, broadcastSignedTransaction;
+  var import_buffer7, ASSOCIATED_TOKEN_PROGRAM, BEE_MIN_SLOTS_PER_WAVE, associatedTokenAddress, claimReadinessFromSession, verifyFinalizedClaimRecord, createAtaInstruction2, buildClaimLaneInstructions, simulateLegacyTransaction, simulationFailure, withRpcTimeout, broadcastSignedTransaction;
   var init_browser_gateway = __esm({
     "app/bee-x1x/browser-gateway.mjs"() {
       "use strict";
@@ -43672,6 +43683,35 @@ X1 Blockchain`)
           elapsedSlots,
           remainingSlots: Math.max(0, requiredSlots - elapsedSlots)
         };
+      };
+      verifyFinalizedClaimRecord = ({ record: record2, player, wave }) => {
+        if (!record2?.meta || !Object.prototype.hasOwnProperty.call(record2.meta, "err") || record2.meta.err !== null)
+          throw new Error("Claim transaction is not an explicit finalized success");
+        const playerText = new PublicKey(player).toBase58();
+        const amount = (rows, mint) => {
+          if (!Array.isArray(rows)) throw new Error("Claim transaction token balances are unavailable");
+          let found = false, total = 0n;
+          for (const row of rows) {
+            if (row?.owner !== playerText || row?.mint !== mint.toBase58()) continue;
+            const raw = row?.uiTokenAmount?.amount;
+            if (typeof raw !== "string" || !/^\d+$/.test(raw)) throw new Error("Claim transaction token balance is malformed");
+            found = true;
+            total += BigInt(raw);
+          }
+          return { found, total };
+        };
+        const preBee = amount(record2.meta.preTokenBalances, BEE_MINT);
+        const postBee = amount(record2.meta.postTokenBalances, BEE_MINT);
+        const preX1x = amount(record2.meta.preTokenBalances, X1X_MINT);
+        const postX1x = amount(record2.meta.postTokenBalances, X1X_MINT);
+        if (!preBee.found || !postBee.found || !postX1x.found)
+          throw new Error("Claim transaction does not contain the canonical wallet token accounts");
+        const beeBurned = preBee.total - postBee.total;
+        const x1xMinted = postX1x.total - preX1x.total;
+        const expected = claimAmounts(wave);
+        if (beeBurned !== expected.bee || x1xMinted !== expected.x1x)
+          throw new Error("Finalized Claim transaction does not contain the exact BEE burn and X1X mint");
+        return { beeBurned, x1xMinted };
       };
       createAtaInstruction2 = (payer, ata, owner, mint, tokenProgram) => new TransactionInstruction({
         programId: ASSOCIATED_TOKEN_PROGRAM,
@@ -43899,7 +43939,7 @@ X1 Blockchain`)
       persist();
       return publish();
     };
-    const verifyFinalized = async () => {
+    const verifyFinalized = async (status) => {
       if (value.transaction === "start" || value.transaction === "restart") {
         const session2 = await gateway.session();
         if (!session2 || !sameKey(session2.player, value.player)) throw new Error("Finalized session belongs to a different wallet");
@@ -43910,12 +43950,11 @@ X1 Blockchain`)
         persist();
         return publish();
       }
-      const settlement = gateway.claimSettlement ? await gateway.claimSettlement() : await Promise.all([gateway.session(), gateway.balances()]).then(([session2, balances]) => ({ session: session2, balances }));
-      const { session, balances: after } = settlement;
+      const session = await gateway.session();
       if (!session || !sameKey(session.player, value.player)) throw new Error("Finalized session belongs to a different wallet");
       const expected = claimAmounts(value.wave);
-      if (BigInt(value.before.bee) - BigInt(after.bee) !== expected.bee || BigInt(after.x1x) - BigInt(value.before.x1x) !== expected.x1x)
-        throw new Error("Finalized balances do not match the exact BEE burn and X1X mint");
+      if (!status?.claimSettlement || BigInt(status.claimSettlement.beeBurned) !== expected.bee || BigInt(status.claimSettlement.x1xMinted) !== expected.x1x)
+        throw new Error(status?.settlementError || "Finalized Claim transaction does not contain the exact BEE burn and X1X mint");
       if (session.nextWave !== value.wave + 1 || session.active !== (value.wave !== 100))
         throw new Error("Finalized session does not match the claimed wave");
       const completedWave = value.wave;
@@ -43927,7 +43966,11 @@ X1 Blockchain`)
     };
     const reconcileBounded = async () => {
       for (let index = 0; index < attempts; index++) {
-        const status = await gateway.getStatus(value.signature, value.message);
+        const status = await gateway.getStatus(
+          value.signature,
+          value.message,
+          value.transaction === "claim" ? { player: value.player, wave: value.wave } : null
+        );
         if (status?.error) {
           if (status.finalized && value.message && value.blockhash !== "legacy-test-adapter" && !status.exactMessage) throw new Error("Finalized transaction message does not match the reviewed transaction");
           receipt("failed", Boolean(status.exactMessage));
@@ -43937,7 +43980,7 @@ X1 Blockchain`)
         }
         if (status?.finalized) {
           if (value.message && value.blockhash !== "legacy-test-adapter" && !status.exactMessage) throw new Error("Finalized transaction message does not match the reviewed transaction");
-          return verifyFinalized();
+          return verifyFinalized(status);
         }
         if (status?.confirmed) {
           value = { ...value, phase: `${value.transaction}-confirmed`, canReconcile: true, error: null };
@@ -44248,28 +44291,9 @@ X1 Blockchain`)
   // app/bee-x1x/mobile-recovery.mjs
   var mobile_recovery_exports = {};
   __export(mobile_recovery_exports, {
-    mobileRecoveryDiagnostic: () => mobileRecoveryDiagnostic,
     prepareMobilePendingRecovery: () => prepareMobilePendingRecovery,
-    quarantineMobilePendingForFreshSession: () => quarantineMobilePendingForFreshSession,
     reconcileSupersededMobilePending: () => reconcileSupersededMobilePending
   });
-  function mobileRecoveryDiagnostic(recovery) {
-    if (!recovery || recovery.quarantined || recovery.reason === "no-pending-record" || recovery.reason === "desktop-unchanged") return null;
-    const reason = DIAGNOSTIC_REASONS.has(recovery.reason) ? recovery.reason : "unrecognized-recovery-state";
-    return `MOBILE RECOVERY CHECK \xB7 ${reason.replaceAll("-", " ").toUpperCase()}`;
-  }
-  function quarantineMobilePendingForFreshSession({ mobile, storage, now = () => Date.now() }) {
-    if (!mobile) return { quarantined: false, reason: "desktop-unchanged" };
-    const raw = storage?.getItem(PENDING_KEY);
-    if (!raw) return { quarantined: false, reason: "no-pending-record" };
-    const parsed = parsePending(raw);
-    if (!parsed && (typeof raw !== "string" || raw.length < 2 || raw.length > 12e3))
-      return { quarantined: false, reason: "pending-record-not-safe-to-classify" };
-    const reason = parsed ? "user-requested-fresh-session" : "user-requested-fresh-session-unclassified";
-    appendQuarantine({ storage, raw, reason, now });
-    storage.removeItem(PENDING_KEY);
-    return { quarantined: true, reason };
-  }
   async function prepareMobilePendingRecovery({ mobile, explicitConnect, storage, gateway, now = () => Date.now() }) {
     if (!mobile) return { gateway, recovery: { quarantined: false, reason: "desktop-unchanged" } };
     let preparedGateway = gateway;
@@ -44302,35 +44326,19 @@ X1 Blockchain`)
     const selectedPlayer = gateway.currentPlayer?.();
     if (!samePlayer(selectedPlayer, record2.player)) return { quarantined: false, reason: "pending-player-not-selected" };
     const status = await gateway.getStatus(record2.signature, record2.message);
-    const exactFinalized = Boolean(status?.finalized && !status.error && status.exactMessage === true);
+    if (!status?.finalized || status.error || status.exactMessage !== true)
+      return { quarantined: false, reason: "pending-transaction-not-exact-finalized" };
     const session = await gateway.session();
     if (!session || !samePlayer(session.player, record2.player))
       return { quarantined: false, reason: "canonical-session-not-matched" };
-    const preparationSlot = typeof record2.preparationSlot === "number" ? record2.preparationSlot : Number.NaN;
-    const sessionStartSlot = Number(session.startSlot);
-    const newerFinalizedSession = session.active === true && Number.isSafeInteger(preparationSlot) && preparationSlot >= 0 && Number.isSafeInteger(sessionStartSlot) && sessionStartSlot > preparationSlot;
-    const observedAt = now();
-    const agedPending = Number.isSafeInteger(record2.preparedAt) && record2.preparedAt >= 0 && observedAt >= record2.preparedAt && observedAt - record2.preparedAt >= AGED_PENDING_RETIREMENT_MS;
-    const superseded = record2.action === "claim" ? Number.isSafeInteger(session.nextWave) && session.nextWave >= record2.wave + 1 || newerFinalizedSession : session.active === true && Number.isSafeInteger(session.nextWave) && session.nextWave > 1 || newerFinalizedSession;
-    let reason;
-    if (exactFinalized) {
-      if (!superseded) return { quarantined: false, reason: "pending-transaction-remains-current" };
-      reason = newerFinalizedSession ? `finalized-${record2.action}-superseded-by-newer-finalized-session` : record2.action === "claim" ? `finalized-claim-wave-${record2.wave}-superseded-by-wave-${session.nextWave}` : `finalized-${record2.action}-superseded-by-wave-${session.nextWave}`;
-    } else {
-      if (agedPending) {
-        reason = `aged-${record2.action}-retired-to-canonical-session`;
-      } else {
-        const expiryEvidenceSafe = canonicalKey(record2.blockhash) && Number.isSafeInteger(record2.lastValidBlockHeight) && record2.lastValidBlockHeight >= 0 && typeof gateway.isExpired === "function";
-        if (!newerFinalizedSession || !expiryEvidenceSafe || !await gateway.isExpired(record2.blockhash, record2.lastValidBlockHeight))
-          return { quarantined: false, reason: "pending-transaction-not-exact-finalized" };
-        reason = `expired-${record2.action}-superseded-by-newer-finalized-session`;
-      }
-    }
-    appendQuarantine({ storage, raw, reason, now: () => observedAt });
+    const superseded = record2.action === "claim" ? Number.isSafeInteger(session.nextWave) && session.nextWave > record2.wave + 1 : session.active === true && Number.isSafeInteger(session.nextWave) && session.nextWave > 1;
+    if (!superseded) return { quarantined: false, reason: "pending-transaction-remains-current" };
+    const reason = record2.action === "claim" ? `finalized-claim-wave-${record2.wave}-superseded-by-wave-${session.nextWave}` : `finalized-${record2.action}-superseded-by-wave-${session.nextWave}`;
+    appendQuarantine({ storage, raw, reason, now });
     storage.removeItem(PENDING_KEY);
     return { quarantined: true, reason };
   }
-  var PENDING_KEY, QUARANTINE_KEY, MAX_QUARANTINE_RECORDS, AGED_PENDING_RETIREMENT_MS, canonicalKey, parsePending, samePlayer, appendQuarantine, safeCurrentPlayer, DIAGNOSTIC_REASONS;
+  var PENDING_KEY, QUARANTINE_KEY, MAX_QUARANTINE_RECORDS, canonicalKey, parsePending, samePlayer, appendQuarantine, safeCurrentPlayer;
   var init_mobile_recovery = __esm({
     "app/bee-x1x/mobile-recovery.mjs"() {
       "use strict";
@@ -44338,7 +44346,6 @@ X1 Blockchain`)
       PENDING_KEY = "honeybound-bee-x1x-pending";
       QUARANTINE_KEY = "honeybound-bee-x1x-mobile-quarantine:v1";
       MAX_QUARANTINE_RECORDS = 5;
-      AGED_PENDING_RETIREMENT_MS = 10 * 6e4;
       canonicalKey = (value) => {
         try {
           return new PublicKey(value).toBase58();
@@ -44383,13 +44390,6 @@ X1 Blockchain`)
           return null;
         }
       };
-      DIAGNOSTIC_REASONS = /* @__PURE__ */ new Set([
-        "pending-record-not-safe-to-classify",
-        "pending-player-not-selected",
-        "pending-transaction-not-exact-finalized",
-        "canonical-session-not-matched",
-        "pending-transaction-remains-current"
-      ]);
     }
   });
 
@@ -44400,7 +44400,7 @@ X1 Blockchain`)
   // app/page.tsx
   var import_react = __toESM(require_react(), 1);
 
-  // node_modules/three/build/three.core.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/three/build/three.core.js
   var REVISION = "185";
   var CullFaceNone = 0;
   var CullFaceBack = 1;
@@ -62013,7 +62013,7 @@ X1 Blockchain`)
     }
   }
 
-  // node_modules/three/build/three.module.js
+  // ../HoneyBound-BEE-X1X-Integration-v1/node_modules/three/build/three.module.js
   function WebGLAnimation() {
     let context = null;
     let isAnimating = false;
@@ -73764,7 +73764,7 @@ void main() {
       jump: " ",
       duck: "arrowdown",
       boost: "shift"
-    }), [mobileSensitivity, setMobileSensitivity] = (0, import_react.useState)(50), [flash, setFlash] = (0, import_react.useState)(""), [reward, setReward] = (0, import_react.useState)(() => ({ ...INITIAL_REWARD })), [freshSessionRecoveryAvailable, setFreshSessionRecoveryAvailable] = (0, import_react.useState)(false), [walletBalances, setWalletBalances] = (0, import_react.useState)(() => ({ bee: null, x1x: null, stale: false })), [runPreparing, setRunPreparing] = (0, import_react.useState)(false), [claimPreparing, setClaimPreparing] = (0, import_react.useState)(false), [claimReadiness, setClaimReadiness] = (0, import_react.useState)(null), [paidContinue, setPaidContinue] = (0, import_react.useState)(() => ({ ...INITIAL_CONTINUE }));
+    }), [mobileSensitivity, setMobileSensitivity] = (0, import_react.useState)(50), [flash, setFlash] = (0, import_react.useState)(""), [reward, setReward] = (0, import_react.useState)(() => ({ ...INITIAL_REWARD })), [walletBalances, setWalletBalances] = (0, import_react.useState)(() => ({ bee: null, x1x: null, stale: false })), [runPreparing, setRunPreparing] = (0, import_react.useState)(false), [claimPreparing, setClaimPreparing] = (0, import_react.useState)(false), [claimReadiness, setClaimReadiness] = (0, import_react.useState)(null), [paidContinue, setPaidContinue] = (0, import_react.useState)(() => ({ ...INITIAL_CONTINUE }));
     const [hud, setHud] = (0, import_react.useState)({
       score: 0,
       wave: 1,
@@ -74353,15 +74353,13 @@ void main() {
       if (!provider) throw new Error("No X1-compatible wallet with transaction signing capability was found");
       let gateway = rewardGateway.current || createBrowserGateway2(provider);
       if (phoneWallet) {
-        const { mobileRecoveryDiagnostic: mobileRecoveryDiagnostic2, prepareMobilePendingRecovery: prepareMobilePendingRecovery2 } = await Promise.resolve().then(() => (init_mobile_recovery(), mobile_recovery_exports));
+        const { prepareMobilePendingRecovery: prepareMobilePendingRecovery2 } = await Promise.resolve().then(() => (init_mobile_recovery(), mobile_recovery_exports));
         const prepared = await prepareMobilePendingRecovery2({
           mobile: true,
           explicitConnect,
           storage: localStorage,
           gateway
         });
-        const diagnostic = explicitConnect ? mobileRecoveryDiagnostic2(prepared.recovery) : null;
-        if (diagnostic) throw new Error(diagnostic);
         gateway = prepared.gateway;
       }
       rewardGateway.current = gateway;
@@ -74399,14 +74397,10 @@ void main() {
       try {
         const controller = await rewardControllerFor(true);
         setReward(await controller.connect());
-        setFreshSessionRecoveryAvailable(false);
         const continueGate = await continueControllerFor();
         setPaidContinue(continueGate.state());
       } catch (error2) {
-        const message = error2 instanceof Error ? error2.message : String(error2);
-        if (isPositivePhoneWalletEnvironment() && message.startsWith("MOBILE RECOVERY CHECK \xB7 "))
-          setFreshSessionRecoveryAvailable(true);
-        setReward((current) => ({ ...current, error: message }));
+        setReward((current) => ({ ...current, error: error2 instanceof Error ? error2.message : String(error2) }));
       }
     }, [continueControllerFor, rewardControllerFor]);
     const reconcileReward = (0, import_react.useCallback)(async () => {
@@ -74474,34 +74468,6 @@ void main() {
         setRunPreparing(false);
       }
     }, [publishRewardTransactionError, rewardControllerFor, runPreparing, startRequested]);
-    const startFreshMobileSession = (0, import_react.useCallback)(async () => {
-      if (runPreparing || !freshSessionRecoveryAvailable) return;
-      setRunPreparing(true);
-      try {
-        const { quarantineMobilePendingForFreshSession: quarantineMobilePendingForFreshSession2 } = await Promise.resolve().then(() => (init_mobile_recovery(), mobile_recovery_exports));
-        const recovery = quarantineMobilePendingForFreshSession2({
-          mobile: isPositivePhoneWalletEnvironment(),
-          storage: localStorage
-        });
-        if (!recovery.quarantined) throw new Error("FRESH SESSION RECOVERY COULD NOT PRESERVE THE OLD RECORD");
-        rewardController.current = null;
-        rewardGateway.current = null;
-        continueController.current = null;
-        setFreshSessionRecoveryAvailable(false);
-        const controller = await rewardControllerFor(true);
-        const connected = await controller.connect();
-        setReward({ ...connected, error: null });
-        let next = connected.phase === "resume-ready" ? await controller.restartRun() : await controller.startRun();
-        if (next.phase === "restart-verified") next = controller.markRunRestarted();
-        else if (next.phase === "start-verified") next = controller.markRunStarted();
-        if (next.phase === "running" && next.authorizedWave === 1) startRequested(1);
-        setReward(next);
-      } catch (error2) {
-        publishRewardTransactionError(error2);
-      } finally {
-        setRunPreparing(false);
-      }
-    }, [freshSessionRecoveryAvailable, publishRewardTransactionError, rewardControllerFor, runPreparing, startRequested]);
     const claimReward = (0, import_react.useCallback)(async () => {
       if (claimPreparing) return;
       setClaimPreparing(true);
@@ -80169,10 +80135,10 @@ float side=sign(uv.x-.5);float outer=smoothstep(.12,.34,abs(uv.x-.5));float uppe
                   " DUCK"
                 ] })
               ] }),
-              isWaveThreePreview() ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "startRunButton actionRequired", onClick: () => startRequested(), children: "TEST WAVE 3" }) : runPreparing ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { className: "startRunButton pendingTxButton", disabled: true, children: [
+              isWaveThreePreview() ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "startRunButton actionRequired", onClick: () => startRequested(), children: "TEST WAVE 3" }) : reward.phase === "disconnected" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "startRunButton actionRequired", onClick: connectWallet, children: "CONNECT" }) : runPreparing ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { className: "startRunButton pendingTxButton", disabled: true, children: [
                 /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "txHourglass", "aria-hidden": "true", children: "\u23F3" }),
                 " STARTING WAVE 1\u2026"
-              ] }) : freshSessionRecoveryAvailable ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "startRunButton actionRequired", onClick: startFreshMobileSession, children: "START FRESH SESSION \xB7 APPROVAL" }) : reward.phase === "disconnected" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "startRunButton actionRequired", onClick: connectWallet, children: "CONNECT" }) : reward.phase === "start-confirmed" && reward.canReconcile ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { className: "startRunButton pendingTxButton", disabled: true, children: [
+              ] }) : reward.phase === "start-confirmed" && reward.canReconcile ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { className: "startRunButton pendingTxButton", disabled: true, children: [
                 /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "txHourglass", "aria-hidden": "true", children: "\u23F3" }),
                 " START CONFIRMED \xB7 FINALIZING WAVE 1\u2026"
               ] }) : reward.canReconcile || continuePaymentLocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", { className: "startRunButton pendingTxButton", disabled: true, children: [

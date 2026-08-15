@@ -28,7 +28,6 @@ const toast = document.querySelector('#toast');
 const honeyboundFrame = document.querySelector('#honeyboundFrame');
 const honeyboundLaunch = document.querySelector('#honeyboundLaunch');
 const playHoneybound = document.querySelector('#playHoneybound');
-const openHoneyboundFullscreen = document.querySelector('#openHoneyboundFullscreen');
 const burnTotalValue = document.querySelector('#burnTotalValue');
 const burnTotalFreshness = document.querySelector('#burnTotalFreshness');
 const beederboardPanel = document.querySelector('.beederboard-panel');
@@ -75,6 +74,29 @@ async function rpc(method, params) {
   const payload = await response.json();
   if (payload.error) throw new Error(payload.error.message || 'X1 RPC request failed');
   return payload.result;
+}
+
+async function rpcBatch(method, paramsList) {
+  if (!Array.isArray(paramsList) || !paramsList.length) return [];
+  const firstId = Date.now();
+  const requests = paramsList.map((params, index) => ({
+    jsonrpc: '2.0', id: firstId + index, method, params
+  }));
+  const response = await fetch(X1_RPC, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify(requests)
+  });
+  if (!response.ok) throw new Error(`X1 RPC batch returned ${response.status}`);
+  const payload = await response.json();
+  if (!Array.isArray(payload)) throw new Error('Invalid X1 RPC batch response');
+  const byId = new Map(payload.map(item => [item.id, item]));
+  return requests.map(request => {
+    const item = byId.get(request.id);
+    if (!item) throw new Error(`Missing X1 RPC batch response ${request.id}`);
+    if (item.error) throw new Error(item.error.message || 'X1 RPC batch request failed');
+    return item.result;
+  });
 }
 
 function accountKeyString(key) {
@@ -479,12 +501,12 @@ async function getConfirmedTransaction(signature) {
   }]);
 }
 
-async function getFinalizedTransaction(signature) {
-  return rpc('getTransaction', [signature, {
+async function getFinalizedTransactions(signatures) {
+  return rpcBatch('getTransaction', signatures.map(signature => [signature, {
     commitment: 'finalized',
     encoding: 'jsonParsed',
     maxSupportedTransactionVersion: 0
-  }]);
+  }]));
 }
 
 async function finalizedProgramSignaturesSince(checkpoint, maxPages = 20) {
@@ -517,7 +539,7 @@ async function refreshBEEderboard() {
     const claims = [];
     for (let offset = 0; offset < signatures.length; offset += 12) {
       const batch = signatures.slice(offset, offset + 12);
-      const transactions = await Promise.all(batch.map(entry => getFinalizedTransaction(entry.signature)));
+      const transactions = await getFinalizedTransactions(batch.map(entry => entry.signature));
       transactions.forEach((transaction, index) => {
         if (!transaction) throw new Error(`Finalized transaction unavailable: ${batch[index].signature}`);
         const claim = classifyHoneyBoundClaim(batch[index].signature, transaction);
@@ -584,6 +606,10 @@ async function refreshBurnTotal() {
   }
 }
 
+function refreshPublicChainData() {
+  return Promise.allSettled([refreshBurnTotal(), refreshBEEderboard()]);
+}
+
 async function classifyEntries(entries) {
   const valid = (entries || []).filter((entry) => entry?.signature && !entry.err);
   const results = await Promise.all(valid.map(async (entry) => {
@@ -620,7 +646,7 @@ async function pollHiveActivity() {
   if (activityPolling || document.visibilityState === 'hidden') return;
   activityPolling = true;
   try {
-    await Promise.all([refreshBurnTotal(), refreshBEEderboard()]);
+    await refreshPublicChainData();
     const signatures = await getRecentBeeSignatures();
     const unseen = signatures.filter((entry) => !seenSignatures.has(entry.signature));
     signatures.forEach((entry) => seenSignatures.add(entry.signature));
@@ -645,7 +671,7 @@ async function pollHiveActivity() {
 }
 
 function initHiveActivity() {
-  refreshBurnTotal();
+  refreshPublicChainData();
   loadInitialActivity();
   pollTimer = setInterval(pollHiveActivity, POLL_INTERVAL_MS);
 }
@@ -718,16 +744,6 @@ function openHoneybound() {
 }
 
 playHoneybound.addEventListener('click', openHoneybound);
-openHoneyboundFullscreen.addEventListener('click', event => {
-  const embeddedGameIsOpen = honeyboundFrame.src !== 'about:blank'
-    && honeyboundFrame.classList.contains('active');
-  if (!embeddedGameIsOpen) return;
-  event.preventDefault();
-  const confirmed = window.confirm(
-    'Are you sure you want to exit your current HoneyBound game and open full screen? Your current run will disconnect.'
-  );
-  if (confirmed) location.assign(HONEYBOUND_PATH);
-});
 honeyboundFrame.addEventListener('load', syncHoneyboundWalletBridge);
 honeyboundFrame.addEventListener('pointerdown', () => {
   syncHoneyboundWalletBridge();
@@ -735,17 +751,17 @@ honeyboundFrame.addEventListener('pointerdown', () => {
 });
 window.addEventListener?.('focus', () => {
   syncHoneyboundWalletBridge();
-  refreshBurnTotal();
+  refreshPublicChainData();
 });
 window.addEventListener?.('pageshow', () => {
   restoreHoneyboundLaunchIfBlank();
   syncHoneyboundWalletBridge();
-  refreshBurnTotal();
+  refreshPublicChainData();
 });
 document.addEventListener?.('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
     syncHoneyboundWalletBridge();
-    refreshBurnTotal();
+    refreshPublicChainData();
   }
 });
 

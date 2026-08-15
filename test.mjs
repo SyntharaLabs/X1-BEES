@@ -32,7 +32,7 @@ class FakeElement {
   pause(){}
 }
 
-function loadFunctions(){
+function loadFunctions(fetchImpl=null){
   const elements=new Map();
   const element=selector=>{
     const key=selector.replace(/^#/,'');
@@ -49,11 +49,9 @@ function loadFunctions(){
       visibilityState:'visible'
     },
     navigator:{},
-    location:{assigned:'',assign(path){this.assigned=path}},
-    confirm:()=>true,
-    fetch:async(url)=>String(url).includes('beederboard-data.json')
+    fetch:fetchImpl || (async(url)=>String(url).includes('beederboard-data.json')
       ? {ok:true,status:200,json:async()=>beederboardSnapshot}
-      : {ok:true,status:200,json:async()=>({result:[]})},
+      : {ok:true,status:200,json:async()=>({result:[]})}),
     setTimeout:()=>1, clearTimeout(){}, setInterval:()=>1, clearInterval(){},
     Date, Intl, Number, BigInt, Math
   };
@@ -187,9 +185,38 @@ test('Hive Motion includes the responsive BEEderboard with separate chain metric
   assert.match(html,/<th scope="col">BEE Burned<\/th>/);
   assert.match(html,/id="beederboardBody"/);
   assert.match(html,/styles\.css\?v=f361716b97bd21a5/);
-  assert.match(html,/app\.js\?v=3e39313069485dda/);
+  assert.match(html,/app\.js\?v=638d66e152df792e/);
   assert.match(css,/\.beederboard-panel \{ grid-column:1 \/ -1/);
   assert.match(css,/@media \(max-width: 620px\)[\s\S]*?\.beederboard-head \{ align-items:flex-start; flex-direction:column/);
+});
+
+test('BEEderboard refresh lifecycle matches the burn counter',()=>{
+  assert.match(js,/function refreshPublicChainData\(\)/);
+  assert.match(js,/Promise\.allSettled\(\[refreshBurnTotal\(\), refreshBEEderboard\(\)\]\)/);
+  assert.match(js,/window\.addEventListener\?\.\('focus',[\s\S]*?refreshPublicChainData\(\)/);
+  assert.match(js,/window\.addEventListener\?\.\('pageshow',[\s\S]*?refreshPublicChainData\(\)/);
+  assert.match(js,/visibilityState === 'visible'[\s\S]*?refreshPublicChainData\(\)/);
+  assert.match(js,/setInterval\(pollHiveActivity, POLL_INTERVAL_MS\)/);
+});
+
+test('BEEderboard catch-up batches finalized transaction reads into one RPC request',async()=>{
+  const calls=[];
+  const app=loadFunctions(async(url,options={})=>{
+    const body=JSON.parse(options.body);
+    calls.push(body);
+    if(!Array.isArray(body)) return {ok:true,status:200,json:async()=>({result:[]})};
+    return {ok:true,status:200,json:async()=>[
+      {jsonrpc:'2.0',id:body[1].id,result:{signature:'second'}},
+      {jsonrpc:'2.0',id:body[0].id,result:{signature:'first'}}
+    ]};
+  });
+  const results=await app.rpcBatch('getTransaction',[
+    ['first',{commitment:'finalized'}],
+    ['second',{commitment:'finalized'}]
+  ]);
+  assert.equal(calls.filter(Array.isArray).length,1);
+  assert.equal(calls.find(Array.isArray).length,2);
+  assert.deepEqual(JSON.parse(JSON.stringify(results)),[{signature:'first'},{signature:'second'}]);
 });
 
 test('BEEderboard snapshot is finalized, complete, ordered, and rebuildable from the exact Claim contract',()=>{
@@ -248,26 +275,6 @@ test('HoneyBound is click-loaded same-origin with blank-stage restoration and a 
   assert.match(js,/location\.assign\(HONEYBOUND_PATH\)/);
 });
 
-test('active embedded HoneyBound asks before full-screen navigation and cancel preserves the run',()=>{
-  assert.match(html,/id="openHoneyboundFullscreen"[^>]+href="\/honeybound\/"/);
-  const app=loadFunctions();
-  const frame=app.document.querySelector('#honeyboundFrame');
-  const link=app.document.querySelector('#openHoneyboundFullscreen');
-  frame.src='/honeybound/';
-  frame.classList.contains=token=>token==='active';
-  let prevented=false;
-  let prompt='';
-  app.confirm=message=>{prompt=message;return false};
-  link.listeners.get('click')({preventDefault(){prevented=true;}});
-  assert.equal(prevented,true);
-  assert.match(prompt,/sure you want to exit/i);
-  assert.equal(app.location.assigned,'');
-
-  app.confirm=()=>true;
-  link.listeners.get('click')({preventDefault(){}});
-  assert.equal(app.location.assigned,'/honeybound/');
-});
-
 test('HoneyBound embed has no redundant fullscreen attribute or unresolved Tailwind import',()=>{
   assert.doesNotMatch(html,/\sallowfullscreen(?:\s|>)/i);
   assert.doesNotMatch(honeyboundCss,/@import\s+["']tailwindcss["']/i);
@@ -297,7 +304,7 @@ test('packaged HoneyBound uses one fixed 20-finalized-slot Claim gate for every 
   assert.match(honeyboundJs,/if \(networkEvidenceInFlight\) return networkEvidenceInFlight/);
   assert.match(honeyboundJs,/cachedNetworkEvidenceAt = now\(\)/);
   assert.match(honeyboundJs,/reward\.phase === "verified" && reward\.wave === hud\.wave/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=0441c5d58f2e7521/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=25fd74c3b3e94f52/);
 });
 
 test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe hive runway',()=>{
@@ -339,7 +346,7 @@ test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe 
   assert.match(honeyboundJs,/FINISH_HONEY_REVEAL_SECONDS = 0\.42/);
   assert.match(honeyboundJs,/finishHoneyRevealScale\(0\) \* 1\.26/);
   assert.match(honeyboundJs,/pollenBaseScale \* finishRevealScale/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=0441c5d58f2e7521/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=25fd74c3b3e94f52/);
 });
 
 test('the wallet bridge is exact-origin and exact-path scoped without automatic provider actions',()=>{
