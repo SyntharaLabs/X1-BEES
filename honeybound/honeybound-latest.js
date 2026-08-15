@@ -74583,7 +74583,20 @@ void main() {
       if (!controller) return;
       const current = controller.state();
       if (current.wave === hud.wave && (current.phase === "claim-ready" || current.signature)) return;
-      void controller.completeWaveAuthoritatively(hud.wave).then((next) => setReward(next)).catch((error2) => publishRewardTransactionError(error2));
+      void controller.completeWaveAuthoritatively(hud.wave).then((next) => setReward(next)).catch(async (error2) => {
+        const message = error2 instanceof Error ? error2.message : String(error2);
+        const current2 = controller.state();
+        if (!isSiteDisconnectedError(message) || current2.transaction || current2.signature) {
+          publishRewardTransactionError(error2);
+          return;
+        }
+        try {
+          setReward(await controller.connect());
+          setReward(await controller.completeWaveAuthoritatively(hud.wave));
+        } catch (recoveryError) {
+          publishRewardTransactionError(recoveryError);
+        }
+      });
     }, [hud.phase, hud.wave, hud.waveGoal, hud.wavePollen, publishRewardTransactionError]);
     const jumpAction = (0, import_react.useCallback)(() => {
       const s = state.current;

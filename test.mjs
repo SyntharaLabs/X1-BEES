@@ -304,7 +304,7 @@ test('packaged HoneyBound uses one fixed 20-finalized-slot Claim gate for every 
   assert.match(honeyboundJs,/if \(networkEvidenceInFlight\) return networkEvidenceInFlight/);
   assert.match(honeyboundJs,/cachedNetworkEvidenceAt = now\(\)/);
   assert.match(honeyboundJs,/reward\.phase === "verified" && reward\.wave === hud\.wave/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=e948d5ba1bfd7b7a/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=4dcd157169a889e1/);
 });
 
 test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe hive runway',()=>{
@@ -346,7 +346,7 @@ test('packaged HoneyBound stays straight for Waves 1-100 and populates the safe 
   assert.match(honeyboundJs,/FINISH_HONEY_REVEAL_SECONDS = 0\.42/);
   assert.match(honeyboundJs,/finishHoneyRevealScale\(0\) \* 1\.26/);
   assert.match(honeyboundJs,/pollenBaseScale \* finishRevealScale/);
-  assert.match(childHtml,/honeybound-latest\.js\?v=e948d5ba1bfd7b7a/);
+  assert.match(childHtml,/honeybound-latest\.js\?v=4dcd157169a889e1/);
 });
 
 test('packaged HoneyBound retries only transient pre-wallet RPC reads',()=>{
@@ -358,6 +358,18 @@ test('packaged HoneyBound retries only transient pre-wallet RPC reads',()=>{
   assert.match(honeyboundJs,/getMultipleAccountsInfo\(/);
   assert.match(honeyboundJs,/simulateTransaction\(/);
   assert.match(honeyboundJs,/getLatestBlockhash\(/);
+});
+
+test('packaged HoneyBound auto-recovers a pre-transaction expired site connection once',()=>{
+  const start=honeyboundJs.indexOf('void controller.completeWaveAuthoritatively(hud.wave).then');
+  const end=honeyboundJs.indexOf('}, [hud.phase, hud.wave, hud.waveGoal',start);
+  const recovery=honeyboundJs.slice(start,end);
+  assert.ok(start >= 0 && end > start);
+  assert.match(recovery,/catch\(async \(error2\)/);
+  assert.match(recovery,/current2\.transaction \|\| current2\.signature/);
+  assert.match(recovery,/await controller\.connect\(\)/);
+  assert.equal((recovery.match(/completeWaveAuthoritatively\(hud\.wave\)/g)||[]).length,2);
+  assert.doesNotMatch(recovery,/controller\.claim\(|sendClaim|signTransaction|sendAndConfirm/);
 });
 
 test('the wallet bridge is exact-origin and exact-path scoped without automatic provider actions',()=>{
