@@ -1,0 +1,25 @@
+{
+  "name": "Honeybound 2.0",
+  "short_name": "Honeybound 2",
+  "description": "Race the honey-king through the lost temple. Temple-run vertical slice.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e10",
+  "theme_color": "#d4a017",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

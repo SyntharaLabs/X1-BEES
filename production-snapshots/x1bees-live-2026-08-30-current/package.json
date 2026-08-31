@@ -1,0 +1,21 @@
+{
+  "name": "x1bees-honey-drip",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs beederboard-api.test.mjs test.mjs",
+    "test:faucet": "node --test tests/faucet-*.test.mjs",
+    "migrate:honey-drip": "node scripts/migrate-honey-drip.cjs"
+  },
+  "dependencies": {
+    "@solana/spl-token": "0.4.15",
+    "@solana/web3.js": "1.98.4",
+    "bs58": "6.0.0",
+    "pg": "8.16.3",
+    "tweetnacl": "1.0.3"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  }
+}

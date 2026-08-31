@@ -1,0 +1,24 @@
+/test.mjs
+/beederboard-api.test.mjs
+/tests
+/scripts
+/.qa-*
+/.env*
+/lib/faucet-schema.sql
+/.agents
+/.claude
+/skills-lock.json
+
+# Preserve the local HB1 package while shipping only the HB2 runtime.
+/honeybound/.DS_Store
+/honeybound/branding
+/honeybound/characters
+/honeybound/enemies
+/honeybound/tracks
+/honeybound/evil-frog-*.png
+/honeybound/honeybound-bee*.png
+/honeybound/honeybound-hive*
+/honeybound/honeybound-latest.css
+/honeybound/honeybound-latest.js
+/honeybound/intro.mp3
+/honeybound/maintenance.css

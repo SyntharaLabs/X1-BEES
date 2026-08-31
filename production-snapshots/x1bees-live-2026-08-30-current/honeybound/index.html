@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-hb2-verified-preview="v1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#d4a017">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<title>HONEYBOUND 2.0 — Verified Mainnet</title>
+<link rel="stylesheet" href="hb2.css?v=acc8d3e0957086bf">
+</head>
+<body>
+<div id="stage"></div>
+
+<!-- HUD: one cohesive HB1-style arcade frame -->
+<div class="hud" id="hud">
+  <div class="hud-top">
+    <div class="hud-panel hud-left">
+      <div class="life-pips" id="life-pips" aria-label="Lives">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="hud-row">
+        <div class="hud-stat"><div class="label">Score</div><div class="value score" id="score">0</div></div>
+        <div class="hud-stat"><div class="label">Jars</div><div class="value" id="coins">0<span class="honey-ic"></span></div></div>
+      </div>
+    </div>
+    <div class="hud-wave" aria-label="Current wave">
+      <div class="wave-kicker">Wave</div>
+      <div class="wave-value" id="wave-val">1 <small>/ 100</small></div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-controls">
+        <button class="icon-btn" id="btn-pause" title="Pause">&#9208;</button>
+        <button class="icon-btn" id="btn-sound" title="Sound">&#128266;</button>
+      </div>
+      <div class="hud-panel hud-dist hud-mile">
+        <div class="label">Next Landmark</div>
+        <div class="val" id="mile-val">0 / 500</div>
+        <div class="bar-wrap"><div class="bar" id="mile-bar"></div></div>
+      </div>
+      <div class="hud-panel hud-dist hud-goal">
+        <div class="label">Delivery</div>
+        <div class="val" id="goal-val">0 / 100 jars</div>
+        <div class="bar-wrap"><div class="bar" id="goal-bar"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mult-chip" id="mult">&#10005;&#10005; 2x HONEY</div>
+
+<div class="boost-meter" id="boost-meter" aria-label="Boost">
+  <div class="label">Boost</div>
+  <div class="bar-wrap"><div class="bar" id="boost-fill"></div></div>
+</div>
+
+<div id="hint">Swipe to steer / hop / dive &middot; Hold to boost</div>
+
+<!-- Start -->
+<div class="overlay" id="ov-start">
+  <div class="logo-badge">H</div>
+  <div class="ov-title">Honeybound 2.0</div>
+  <div class="ov-body">
+    Collect honey, clear the ruins, and reach the hive.
+    <br><br>
+    <span class="kbd">&larr;</span> <span class="kbd">&rarr;</span> steer &nbsp;
+    <span class="kbd">&uarr;</span> hop &nbsp;
+    <span class="kbd">&darr;</span> dive &nbsp;
+    <span class="kbd">Shift</span> boost
+    <br>Or swipe on mobile; hold to boost.
+  </div>
+  <div class="wallet-panel">
+    <div class="reward-note">Verified Gameplay · Play → Replay → Burn BEE · Mint X1X</div>
+    <div class="wallet-row">
+      <button class="btn-secondary" id="btn-wallet">Connect X1 Wallet</button>
+      <button class="btn-secondary" id="btn-backpack">Connect Backpack</button>
+    </div>
+    <div class="wallet-state" id="wallet-state">Wallet not connected</div>
+    <div class="settlement-status" id="start-chain-status">Connect an X1 Mainnet wallet to begin a verified run.</div>
+  </div>
+  <button class="btn" id="btn-start">Start Wave 1</button>
+  <button class="btn-secondary" id="btn-new-run-start" hidden>Restart Game at Wave 1 — Free</button>
+  <div class="ov-foot">X1 Mainnet &middot; self-custodial</div>
+</div>
+
+<!-- Game over -->
+<div class="overlay off" id="ov-over">
+  <div class="logo-badge">H</div>
+  <div class="ov-title ov-title-compact">Bee Down</div>
+  <div class="ov-stats">
+    <div class="ov-stat"><div class="label">Score</div><div class="value score" id="g-score">0</div></div>
+    <div class="ov-stat"><div class="label">Distance</div><div class="value" id="g-dist">0 m</div></div>
+    <div class="ov-stat"><div class="label">Jars</div><div class="value" id="g-coins">0</div></div>
+    <div class="ov-stat"><div class="label">Best</div><div class="value" id="g-best">0</div></div>
+  </div>
+  <div id="death-cause"></div>
+  <div class="settlement-card" id="continue-card">
+    <div class="settlement-kicker">Run Recovery</div>
+    <div class="settlement-detail" id="continue-detail">Return to Wave 1. Wallet review is required, but no 0.05 XNT Continue is charged.</div>
+    <div class="settlement-status" id="continue-status">Restart at Wave 1 for free, or use paid Continue only on Wave 2 and later.</div>
+  </div>
+  <button class="btn" id="btn-restart">Restart Game at Wave 1 — Free</button>
+  <button class="btn-secondary" id="btn-new-run-over" hidden>Restart Game at Wave 1 — Free</button>
+  <div class="settlement-status">Wallet review is required; no 0.05 XNT Continue is charged.</div>
+</div>
+
+<!-- Pause -->
+<div class="overlay off" id="ov-pause">
+  <div class="ov-title ov-title-compact">Paused</div>
+  <button class="btn" id="btn-resume">Resume</button>
+  <button class="btn-secondary" id="btn-new-run-pause">Restart Game at Wave 1 — Free</button>
+  <div class="settlement-status">Wallet review is required; no 0.05 XNT Continue is charged.</div>
+</div>
+
+<!-- Level Complete -->
+<div class="overlay off" id="ov-level">
+  <div class="hive-badge" role="img" aria-label="Beehive"></div>
+  <div class="ov-title ov-title-large" id="lvl-title">Level 1 Complete!</div>
+  <div class="ov-sub" id="lvl-sub">100 Jars Delivered</div>
+  <div class="ov-stats">
+    <div class="ov-stat"><div class="label">Score</div><div class="value score" id="lvl-score">0</div></div>
+    <div class="ov-stat"><div class="label">Distance</div><div class="value" id="lvl-dist">0 m</div></div>
+    <div class="ov-stat"><div class="label">Jars</div><div class="value" id="lvl-coins">0</div></div>
+  </div>
+  <div id="lvl-time"></div>
+  <div class="settlement-card" id="verified-status-card" hidden>
+    <div class="settlement-kicker">Verified gameplay</div>
+    <div class="settlement-title">Gameplay Replay</div>
+    <div class="settlement-status" id="verified-level-status">Preparing independent replay…</div>
+  </div>
+  <div class="settlement-card" id="claim-card" hidden>
+    <div class="settlement-kicker">X1 Mainnet reward</div>
+    <div class="settlement-title" id="claim-title">Wave 1 Reward</div>
+    <div class="settlement-detail" id="claim-detail">Burn 100 BEE → Mint 1,000 X1X</div>
+    <div class="settlement-status" id="claim-status">Wallet review is required only when you press Claim.</div>
+    <div class="claim-actions">
+      <button class="btn-compact" id="btn-claim">Claim Reward</button>
+    </div>
+    <a class="receipt-link" id="claim-receipt" href="#" target="_blank" rel="noopener noreferrer" hidden>View successful Claim on X1Bench</a>
+  </div>
+  <button class="btn" id="btn-level-restart">Next Wave</button>
+</div>
+
+<!-- QA instrumentation: trusted touchmove observation hook.
+     Logs {x,y,threshold} for every trusted touchmove event so the CDP gate
+     can pin the mobile-swipe flake without replacing trusted
+     Input.dispatchTouchEvent with synthetic in-page TouchEvent. -->
+<script src="game/touch-debug.js?v=078fee50ee991a70"></script>
+
+<script src="three.min.js"></script>
+<script src="game/core.js?v=ab95e9a707692964"></script>
+<script src="game/assets.js?v=bbddbd8b10961953"></script>
+
+<script src="game/verified-production-config.js"></script>
+<script type="module" src="game/verified-preview.bundle.8419c9473d3e2618.mjs"></script>
+
+</body>
+</html>
